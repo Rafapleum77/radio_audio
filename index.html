@@ -5348,15 +5348,21 @@
             🎧 <strong style="color:#1DB954;">Ouvir aqui apoia o artista de verdade.</strong> Cada play seu, logado no Spotify, gera royalty que mantém a rádio no ar. Siga a playlist e deixe tocando enquanto trabalha.
           </div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;">
-            <a href="https://open.spotify.com/playlist/4LRkYPbx8fkKRGcDJweLeI" target="_blank" rel="noopener"
+            <a class="spPlLink" href="https://open.spotify.com/playlist/1QiHU7ys0k4QVYTNyxzCfA" target="_blank" rel="noopener"
                style="display:flex;align-items:center;justify-content:center;gap:6px;padding:9px;background:#1DB954;color:#000;font-family:'Orbitron',monospace;font-size:10px;font-weight:700;letter-spacing:.5px;text-decoration:none;border-radius:6px;transition:.15s;"
                onmouseover="this.style.background='#1ed760'" onmouseout="this.style.background='#1DB954'">▶ ABRIR & SEGUIR</a>
-            <a href="https://open.spotify.com/playlist/4LRkYPbx8fkKRGcDJweLeI" target="_blank" rel="noopener"
+            <a class="spPlLink" href="https://open.spotify.com/playlist/1QiHU7ys0k4QVYTNyxzCfA" target="_blank" rel="noopener"
                style="display:flex;align-items:center;justify-content:center;gap:6px;padding:9px;background:transparent;color:#1DB954;border:1px solid rgba(30,215,96,0.5);font-family:'Orbitron',monospace;font-size:10px;font-weight:700;letter-spacing:.5px;text-decoration:none;border-radius:6px;transition:.15s;"
                onmouseover="this.style.background='rgba(30,215,96,0.12)'" onmouseout="this.style.background='transparent'">♥ SALVAR FAIXAS</a>
           </div>
         </div>
-        <iframe src="https://open.spotify.com/embed/playlist/4LRkYPbx8fkKRGcDJweLeI?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="display:block;"></iframe>
+        <div id="spLangTabs" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:0 0 8px;">
+          <button type="button" data-pl="1QiHU7ys0k4QVYTNyxzCfA" style="padding:9px 4px;background:#1DB954;color:#000;border:1px solid rgba(30,215,96,0.5);font-family:'Orbitron',monospace;font-size:10px;font-weight:700;letter-spacing:.5px;border-radius:6px;cursor:pointer;">🇧🇷 PORTUGUÊS</button>
+          <button type="button" data-pl="0XJHK6SlSC7YjpRmTIpjdi" style="padding:9px 4px;background:transparent;color:#1DB954;border:1px solid rgba(30,215,96,0.5);font-family:'Orbitron',monospace;font-size:10px;font-weight:700;letter-spacing:.5px;border-radius:6px;cursor:pointer;">🇺🇸 ENGLISH</button>
+          <button type="button" data-pl="2NtHV99HKuPeevN7nC7byA" style="padding:9px 4px;background:transparent;color:#1DB954;border:1px solid rgba(30,215,96,0.5);font-family:'Orbitron',monospace;font-size:10px;font-weight:700;letter-spacing:.5px;border-radius:6px;cursor:pointer;">🇪🇸 ESPAÑOL</button>
+        </div>
+        <iframe id="spPlFrame" src="https://open.spotify.com/embed/playlist/1QiHU7ys0k4QVYTNyxzCfA?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="display:block;"></iframe>
+        <script>(function(){var t=document.getElementById('spLangTabs');if(!t)return;t.addEventListener('click',function(e){var b=e.target.closest('button[data-pl]');if(!b)return;var id=b.getAttribute('data-pl');document.getElementById('spPlFrame').src='https://open.spotify.com/embed/playlist/'+id+'?utm_source=generator&theme=0';[].forEach.call(document.querySelectorAll('a.spPlLink'),function(a){a.href='https://open.spotify.com/playlist/'+id;});[].forEach.call(t.querySelectorAll('button'),function(x){var on=x===b;x.style.background=on?'#1DB954':'transparent';x.style.color=on?'#000':'#1DB954';});});})();</script>
         <div style="margin-top:12px;padding:0 2px 8px;font-family:'Orbitron',monospace;font-size:11px;font-weight:700;letter-spacing:.5px;color:#1DB954;">💿 NOSSO ÁLBUM NO SPOTIFY</div>
         <iframe src="https://open.spotify.com/embed/album/16Ly4jZLFOFrbPkIvhzUos?utm_source=generator" width="100%" height="352" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="display:block;border-radius:12px;"></iframe>
       </div>
