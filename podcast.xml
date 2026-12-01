@@ -32,7 +32,37 @@
   <podcast:value type="lightning" method="lnaddress" suggested="0.00000005000">
     <podcast:valueRecipient name="Rádio Bitcoin.org" type="lnaddress" address="texugorecords@walletofsatoshi.com" split="100"/>
   </podcast:value>
-  <lastBuildDate>Tue, 01 Dec 2026 13:05:04 -0300</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 17:05:06 -0300</lastBuildDate>
+  <item>
+    <title>Fechamento de Mercado — 01/12/2026 17:05</title>
+    <description>Como o dia terminou nas bolsas e no Bitcoin.</description>
+    <itunes:summary>Como o dia terminou nas bolsas e no Bitcoin.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-01_1705_mercado_fechamento.mp3" length="1536878" type="audio/mpeg"/>
+    <guid isPermaLink="false">47b944e0474f47c23d8adca824827105</guid>
+    <pubDate>Tue, 01 Dec 2026 17:05:06 -0300</pubDate>
+    <itunes:duration>00:01:36</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Melhores Oportunidades — 01/12/2026 17:05</title>
+    <description>Onde estão as oportunidades do dia.</description>
+    <itunes:summary>Onde estão as oportunidades do dia.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-01_1705_mercado_oportunidades.mp3" length="1540640" type="audio/mpeg"/>
+    <guid isPermaLink="false">d4c69b9b8fe54ad9a3f09441356a88eb</guid>
+    <pubDate>Tue, 01 Dec 2026 17:05:06 -0300</pubDate>
+    <itunes:duration>00:01:36</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Missão Bitcoin — 01/12/2026 17:05</title>
+    <description>A missão em campo: Bitcoin no mundo real.</description>
+    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-01_1705_missao_bitcoin_cde.mp3" length="288852" type="audio/mpeg"/>
+    <guid isPermaLink="false">22c0c9f333b36705992c2b6915039624</guid>
+    <pubDate>Tue, 01 Dec 2026 17:05:06 -0300</pubDate>
+    <itunes:duration>00:00:18</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Siga o Dinheiro — 01/12/2026 13:05</title>
     <description>O fluxo do dinheiro do dia, explicado.</description>
@@ -3001,36 +3031,6 @@
     <guid isPermaLink="false">308110fc20caad46260eccb14e9b99b1</guid>
     <pubDate>Tue, 10 Nov 2026 13:05:05 -0300</pubDate>
     <itunes:duration>00:00:21</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Boletim de Notícias Bitcoin — 10/11/2026 10:05</title>
-    <description>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</description>
-    <itunes:summary>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-10_1005_boletim_noticias.mp3" length="1122263" type="audio/mpeg"/>
-    <guid isPermaLink="false">76ec1ca42ff96828ab8ee14ae2c3a171</guid>
-    <pubDate>Tue, 10 Nov 2026 10:05:05 -0300</pubDate>
-    <itunes:duration>00:01:10</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Plantão Bitcoin — 10/11/2026 10:05</title>
-    <description>Alerta de preço: o que aconteceu e por quê.</description>
-    <itunes:summary>Alerta de preço: o que aconteceu e por quê.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-10_1005_alerta_preco.mp3" length="511207" type="audio/mpeg"/>
-    <guid isPermaLink="false">f666b1d447b6a80069929e2582433ae9</guid>
-    <pubDate>Tue, 10 Nov 2026 10:05:05 -0300</pubDate>
-    <itunes:duration>00:00:31</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Missão Bitcoin — 10/11/2026 10:05</title>
-    <description>A missão em campo: Bitcoin no mundo real.</description>
-    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-10_1005_missao_bitcoin_cde.mp3" length="259177" type="audio/mpeg"/>
-    <guid isPermaLink="false">0a0454b115bbd700ef1181bfcab15f66</guid>
-    <pubDate>Tue, 10 Nov 2026 10:05:05 -0300</pubDate>
-    <itunes:duration>00:00:16</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
