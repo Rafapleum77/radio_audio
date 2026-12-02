@@ -8,7 +8,7 @@
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://radiobitcoin.org/media-kit.html">
 <meta property="og:title" content="Media Kit — Rádio Bitcoin">
-<meta property="og:description" content="Anuncie para a única rádio Bitcoin 24h em língua portuguesa. 8 países, 24/7 no ar.">
+<meta property="og:description" content="Anuncie para a única rádio Bitcoin 24h em língua portuguesa. 24/7 no ar.">
 <meta property="og:image" content="img/og/og_home.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 <style>
@@ -186,7 +186,7 @@ footer a{color:var(--gold);text-decoration:none;}
 <div class="hero">
   <div class="hero-badge">MEDIA KIT · 2026</div>
   <h1>A VOZ DO BITCOIN<br>EM <span>LÍNGUA PORTUGUESA</span></h1>
-  <p class="hero-sub">Rádio Bitcoin é a única rádio Bitcoin 24 horas em português — 24h no ar, 8 países, audiência de bitcoiners, investidores e empreendedores que já tomaram a decisão mais importante das suas vidas.</p>
+  <p class="hero-sub">Rádio Bitcoin é a única rádio Bitcoin 24 horas em português — 24h no ar, audiência de bitcoiners, investidores e empreendedores que já tomaram a decisão mais importante das suas vidas.</p>
 
   <div class="hero-metrics">
     <div class="hm">
@@ -195,9 +195,9 @@ footer a{color:var(--gold);text-decoration:none;}
       <div class="hm-sub">365 dias por ano</div>
     </div>
     <div class="hm">
-      <div class="hm-val green">8</div>
+      <div class="hm-val green" id="mk-hero-paises">—</div>
       <div class="hm-label">Países</div>
-      <div class="hm-sub">Alcance global</div>
+      <div class="hm-sub">Com visita nos últimos 30 dias</div>
     </div>
     <div class="hm">
       <div class="hm-val cyan">10:30</div>
@@ -235,16 +235,45 @@ footer a{color:var(--gold);text-decoration:none;}
   </div>
   <div id="mk-paises-lista" style="margin-top:14px;font-size:11px;color:#9ca3af;text-align:center;line-height:1.8;"></div>
   <script>
+  /* Todo número de país desta página sai do metricas.json (GoatCounter, 30 dias).
+     Nada de número fixo no HTML: o "8 países" antigo era a lista cortada em 8. */
   (function(){
-    fetch('metricas.json?t='+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(m){
-      if(!m) return;
+    var nomes=null; try{ nomes=new Intl.DisplayNames(['pt-BR'],{type:'region'}); }catch(e){}
+    function nomePais(x){
+      if(x&&x.id&&nomes){ try{ var n=nomes.of(String(x.id).toUpperCase()); if(n&&n!==x.id) return n; }catch(e){} }
+      return (x&&x.pais)||'';
+    }
+    function bandeira(x){
+      var id=x&&x.id; if(!id||!/^[A-Za-z]{2}$/.test(id)) return '';
+      id=id.toUpperCase();
+      try{ return String.fromCodePoint(127397+id.charCodeAt(0),127397+id.charCodeAt(1))+' '; }catch(e){ return ''; }
+    }
+    function aplicar(m){
       var v=document.getElementById('mk-visitas'); if(v) v.textContent=(m.visitas_30d||0).toLocaleString('pt-BR');
       var p=document.getElementById('mk-paises'); if(p) p.textContent=m.paises_total||0;
-      var a=document.getElementById('mk-atualizado'); if(a&&m.atualizado_em){ try{ a.textContent=new Date(m.atualizado_em).toLocaleDateString('pt-BR'); }catch(e){} }
+      var h=document.getElementById('mk-hero-paises'); if(h&&m.paises_total) h.textContent=m.paises_total;
+      var a=document.getElementById('mk-atualizado');
+      if(a&&m.atualizado_em){ var d=String(m.atualizado_em).slice(0,10).split('-'); if(d.length===3) a.textContent=d[2]+'/'+d[1]+'/'+d[0]; }
+      var top=(m.top_paises||[]).filter(function(x){return x&&x.pais;});
+      var resto=(m.paises_total||0)-top.length;
+      var mais=resto>0?('+ '+resto+(resto===1?' país':' países')):'';
       var lista=document.getElementById('mk-paises-lista');
-      if(lista&&m.top_paises&&m.top_paises.length){
-        lista.innerHTML='🌎 '+m.top_paises.map(function(x){return x.pais;}).filter(Boolean).join(' · ');
+      if(lista&&top.length){ lista.textContent='🌎 '+top.map(nomePais).join(' · ')+(mais?' · '+mais:''); }
+      var tags=document.getElementById('mk-paises-tags'), bloco=document.getElementById('mk-presenca');
+      if(tags&&bloco&&top.length){
+        tags.textContent='';
+        top.forEach(function(x,i){
+          var s=document.createElement('span'); s.className='country-tag'+(i<3?' top':'');
+          s.textContent=bandeira(x)+nomePais(x); tags.appendChild(s);
+        });
+        if(mais){ var r=document.createElement('span'); r.className='country-tag'; r.textContent=mais; tags.appendChild(r); }
+        bloco.style.display='';
       }
+    }
+    fetch('metricas.json?t='+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(m){
+      if(!m) return;
+      if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded',function(){ aplicar(m); }); }
+      else { aplicar(m); }
     }).catch(function(){});
   })();
   </script>
@@ -289,25 +318,10 @@ footer a{color:var(--gold);text-decoration:none;}
     </div>
   </div>
 
-  <div class="section-label" style="margin-bottom:16px;">Presença global</div>
-  <div class="countries">
-    <span class="country-tag top">🇧🇷 Brasil</span>
-    <span class="country-tag top">🇵🇹 Portugal</span>
-    <span class="country-tag top">🇺🇸 EUA</span>
-    <span class="country-tag">🇦🇴 Angola</span>
-    <span class="country-tag">🇲🇿 Moçambique</span>
-    <span class="country-tag">🇦🇷 Argentina</span>
-    <span class="country-tag">🇨🇴 Colômbia</span>
-    <span class="country-tag">🇲🇽 México</span>
-    <span class="country-tag">🇪🇸 Espanha</span>
-    <span class="country-tag">🇬🇧 Reino Unido</span>
-    <span class="country-tag">🇩🇪 Alemanha</span>
-    <span class="country-tag">🇳🇱 Holanda</span>
-    <span class="country-tag">🇨🇦 Canadá</span>
-    <span class="country-tag">🇯🇵 Japão</span>
-    <span class="country-tag">🇦🇺 Austrália</span>
-    <span class="country-tag">🇨🇭 Suíça</span>
-    <span class="country-tag">+ 25 países</span>
+  <!-- Lista montada pelo script do bloco "Números reais", a partir do metricas.json. Sem dado, não aparece. -->
+  <div id="mk-presenca" style="display:none;">
+    <div class="section-label" style="margin-bottom:16px;">Visitas por país · últimos 30 dias</div>
+    <div class="countries" id="mk-paises-tags"></div>
   </div>
 
   <!-- Horários nobres -->
