@@ -2,60 +2,55 @@
 
 ## Premissa comercial
 
-Os valores abaixo são uma **tabela inicial sugerida**, criada para organizar a conversa comercial e facilitar pilotos. Eles não representam uma avaliação definitiva da audiência ou do inventário da rádio. Antes de apresentar a proposta final, devem ser calibrados com métricas próprias, custos de produção, disponibilidade de equipe, alcance por canal, complexidade do briefing e exigências jurídicas do patrocinador.
+Os valores abaixo são a **tabela vigente da Rádio Bitcoin, em dólar (US$)**, atualizada em 02/12/2026. É a mesma tabela publicada no media kit (radiobitcoin.org/media-kit.html) e na página Anuncie (radiobitcoin.org/anuncie.html): se um valor ou uma entrega mudar, muda nos três lugares ao mesmo tempo. Números de audiência usados em proposta são sempre os medidos no dia, por canal e período, nunca estimativas.
 
-A contratação recomendada é mensal, com prazo mínimo de três meses para permitir planejamento, produção, distribuição e avaliação. Todos os conteúdos publicitários devem ser identificados como parceria ou publicidade, aprovados pelo patrocinador dentro do prazo acordado e separados de opinião editorial, notícia e recomendação financeira.
+A contratação é mensal. Bronze e Silver podem começar com um mês; o Gold tem prazo mínimo de três meses, para permitir planejamento, produção, distribuição e avaliação. Todos os conteúdos publicitários devem ser identificados como parceria ou publicidade, aprovados pelo patrocinador dentro do prazo acordado e separados de opinião editorial, notícia e recomendação financeira.
 
 ## Tabela resumida
 
-| Pacote | Valor mensal sugerido | Cotas disponíveis | Perfil indicado |
-|---|---:|---:|---|
-| **Gold** | **R$ 18.000/mês** | 1 cota principal por categoria | Marca que deseja presença recorrente, conteúdo proprietário e associação prioritária à programação. |
-| **Silver** | **R$ 9.000/mês** | Até 3 cotas | Marca que deseja presença contínua com episódios, spots e redes sociais. |
-| **Bronze** | **R$ 3.500/mês** | Até 6 cotas | Empresa que quer testar a parceria com uma presença mais enxuta e mensurável. |
+| Pacote | Valor mensal | Prazo mínimo | Cotas disponíveis | Perfil indicado |
+|---|---:|---:|---:|---|
+| **Gold** | **US$ 1.497/mês** | 3 meses | 1 cota por categoria, com exclusividade | Marca que deseja presença recorrente, conteúdo proprietário e associação prioritária à programação. |
+| **Silver** | **US$ 497/mês** | 1 mês | Até 3 cotas simultâneas | Marca que deseja presença contínua com spots de voz, destaque na home e newsletter. |
+| **Bronze** | **US$ 197/mês** | 1 mês | Até 6 cotas | Empresa que quer testar a parceria com uma presença mais enxuta e mensurável. |
 
 Os valores não incluem deslocamento internacional, produção externa, tradução, contratação de equipe adicional, taxas de evento, impulsionamento pago ou custos de terceiros. Esses itens devem ser orçados separadamente.
 
 ## Gold — patrocinador principal
 
-**Valor sugerido:** R$ 18.000 por mês.  
-**Prazo recomendado:** três meses.  
-**Cota:** uma cota principal por categoria de negócio, sujeita à aprovação e à disponibilidade.
+**Valor:** US$ 1.497 por mês.  
+**Prazo mínimo:** três meses.  
+**Cota:** uma cota por categoria de negócio, com exclusividade na categoria, sujeita à aprovação e à disponibilidade.
 
-### Entregas mensais
+### Entregas
 
-| Entrega | Quantidade sugerida |
-|---|---:|
-| Spot de até 30 segundos na programação | Até 6 inserções por dia, em horários distribuídos |
-| Episódio ou boletim especial com apresentação da marca | 2 por mês |
-| Entrevista com porta-voz, quando houver aderência editorial | 1 por mês |
-| Posts de distribuição nas redes da rádio | Até 8 peças por mês |
-| Menção em newsletter ou boletim de relacionamento | Até 2 por mês |
-| Presença na página “Parceiros” ou “Anuncie” | Durante a vigência |
-| Integração com agenda ou cobertura de evento | 1 ação mensal, conforme credenciamento e escopo |
-| Relatório de campanha | Mensal, com entregas, links e métricas disponíveis |
+- Tudo do Silver
+- Banner Hero full-width na home
+- 4 spots de voz por hora no horário nobre (10:30 e 16:30)
+- Painel editorial dedicado co-branded
+- Menção em todos os e-mails da semana
+- Badge “Parceiro Principal da Rádio” em todas as páginas
+- Relatório semanal detalhado (CTR, impressões, conversões)
+- Reunião mensal de estratégia com Rafael
 
 ### Benefícios comerciais
 
-O Gold recebe prioridade de calendário, reunião mensal de revisão, possibilidade de exclusividade por categoria e direito de primeira negociação para séries ou coberturas diretamente relacionadas ao seu território. A exclusividade não se aplica automaticamente a toda a rádio; deve constar no contrato com categoria, período e canais definidos.
+O Gold recebe prioridade de calendário, reunião mensal de estratégia, exclusividade por categoria e direito de primeira negociação para séries ou coberturas diretamente relacionadas ao seu território. A exclusividade não se aplica automaticamente a toda a rádio; deve constar no contrato com categoria, período e canais definidos.
 
 ## Silver — parceiro editorial
 
-**Valor sugerido:** R$ 9.000 por mês.  
-**Prazo recomendado:** três meses.  
+**Valor:** US$ 497 por mês.  
+**Prazo mínimo:** um mês.  
 **Cotas:** até três parceiros simultâneos, evitando sobreposição direta de categoria quando possível.
 
-### Entregas mensais
+### Entregas
 
-| Entrega | Quantidade sugerida |
-|---|---:|
-| Spot de até 30 segundos na programação | Até 3 inserções por dia |
-| Episódio, boletim ou quadro com apoio da marca | 1 por mês |
-| Posts nas redes da rádio | Até 4 peças por mês |
-| Menção em uma edição de newsletter ou boletim | 1 por mês |
-| Entrevista ou participação temática | 1 por trimestre, se aprovada editorialmente |
-| Presença na página de parceiros | Durante a vigência |
-| Relatório de campanha | Ao final de cada mês |
+- Tudo do Bronze
+- 2 spots de voz IA por dia (14 por semana)
+- Slot destacado no cockpit da home
+- 1 menção por semana na newsletter
+- Marcador premium no Mapa Bitcoin
+- Relatório quinzenal de métricas
 
 ### Benefícios comerciais
 
@@ -63,19 +58,17 @@ O Silver é indicado para empresas que precisam de continuidade, mas preferem co
 
 ## Bronze — piloto de entrada
 
-**Valor sugerido:** R$ 3.500 por mês.  
-**Prazo recomendado:** um a três meses.  
+**Valor:** US$ 197 por mês.  
+**Prazo mínimo:** um mês.  
 **Cotas:** até seis parceiros, com separação por setor sempre que possível.
 
-### Entregas mensais
+### Entregas
 
-| Entrega | Quantidade sugerida |
-|---|---:|
-| Spot de até 30 segundos na programação | Até 1 inserção por dia |
-| Menção ou chamada em conteúdo relacionado | Até 4 por mês |
-| Post de apresentação da parceria | 1 por mês |
-| Presença na página de parceiros | Durante a vigência |
-| Relatório simplificado | Ao final do período |
+- Logo no painel de Parceiros (home)
+- Link externo permanente
+- 1 menção na newsletter mensal
+- Badge “Apoiador” no Mapa Bitcoin
+- Relatório mensal de impressões
 
 ### Benefícios comerciais
 
@@ -83,25 +76,27 @@ O Bronze permite validar mensagem, canal e resposta do público sem exigir uma c
 
 ## Add-ons e projetos avulsos
 
-| Item adicional | Valor inicial sugerido |
+Os avulsos não têm preço de tabela: o valor é passado sob consulta, conforme escopo, agenda e equipe.
+
+| Item adicional | Valor |
 |---|---:|
-| Episódio especial avulso | R$ 3.000 |
-| Entrevista ou painel gravado | R$ 2.500 |
-| Pacote de 5 posts adaptados para redes | R$ 1.500 |
-| Newsletter patrocinada | R$ 1.000 por edição |
-| Cobertura editorial remota de evento | R$ 3.500 por evento |
-| Cobertura presencial nacional | A partir de R$ 6.500 + despesas |
+| Episódio especial avulso | Sob consulta |
+| Entrevista ou painel gravado | Sob consulta |
+| Pacote de 5 posts adaptados para redes | Sob consulta |
+| Newsletter patrocinada | Sob consulta |
+| Cobertura editorial remota de evento | Sob consulta |
+| Cobertura presencial nacional | Sob consulta + despesas |
 | Cobertura internacional | Orçamento sob medida + despesas |
-| Produção de spot de 30 segundos | R$ 900 |
-| Tradução ou adaptação para inglês/espanhol | A partir de R$ 600 |
+| Produção de spot de 30 segundos | Sob consulta |
+| Tradução ou adaptação para inglês/espanhol | Sob consulta |
 
 Os add-ons dependem de agenda, equipe e aprovação. A cobertura de evento depende de credenciamento, autorização de imagem/áudio, acesso ao local e regras do organizador.
 
-## Condições comerciais sugeridas
+## Condições comerciais
 
-O pagamento recomendado é de 50% na aprovação do calendário e 50% até o quinto dia útil do mês de veiculação. Para contratos trimestrais pagos antecipadamente, pode ser concedido desconto de até 10%, desde que a redução não comprometa a produção e esteja prevista na proposta final.
+O pagamento é antecipado, em Bitcoin (Lightning ou on-chain), USDC ou PIX. A campanha entra no ar em até 48 horas depois do pagamento e da aprovação do texto (72 horas no Gold).
 
-O prazo mínimo para iniciar uma campanha é de dez dias úteis após o recebimento do briefing, dos materiais da marca e da aprovação comercial. Campanhas com entrevista, evento, tradução, produção audiovisual ou revisão jurídica podem exigir prazo maior.
+Campanhas com entrevista, evento, tradução, produção audiovisual ou revisão jurídica podem exigir prazo maior, combinado na proposta.
 
 A marca deve fornecer logotipo, manual de identidade, links oficiais, mensagens aprovadas, contatos de aprovação e eventuais avisos legais. A Rádio Bitcoin deve informar o calendário, produzir os ativos combinados, indicar o que é publicidade e entregar relatório com os dados efetivamente disponíveis.
 
@@ -124,11 +119,11 @@ Antes da contratação, escolher entre três e cinco indicadores coerentes com o
 **Público prioritário:** [descrição]  
 **Tema editorial:** [tema]  
 **Entregas:** [listar entregas aprovadas]  
-**Investimento:** R$ [valor]  
+**Investimento:** US$ [valor]  
 **Responsável pela aprovação:** [nome e contato]  
 **Indicadores:** [lista de métricas]  
 **Próxima revisão:** [data]
 
 ## Nota para negociação
 
-Começar pelo objetivo e pelo piloto, não pelo desconto. Se o cliente pedir redução, oferecer menor volume, prazo mais curto ou menos canais em vez de manter todas as entregas por um preço menor. Qualquer desconto deve ser trocado por contrapartida clara, como pagamento antecipado, contrato trimestral, fornecimento de materiais prontos ou redução de complexidade de produção.
+Começar pelo objetivo e pelo piloto, não pelo desconto. Se o cliente pedir redução, oferecer menor volume, prazo mais curto ou menos canais em vez de manter todas as entregas por um preço menor. Qualquer desconto deve ser trocado por contrapartida clara, como contrato trimestral, fornecimento de materiais prontos ou redução de complexidade de produção.
