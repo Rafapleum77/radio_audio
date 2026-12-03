@@ -1,5 +1,6 @@
 {
   "_como_usar": "Agrupa versões da mesma música (idiomas, remixes) para a rotação nunca tocar duas irmãs perto — mínimo de 12 faixas entre elas. Chave = nome livre da família; valores = títulos ou nomes de arquivo, escritos como quiser: o start_stream.sh compara em forma canônica (minúscula, sem acento, só letras e números), então 'A força que não existe', 'a_forca_que_nao_existe' e 'A Forca Que Nao Existe' são a mesma coisa. Sufixos _pt/_es/_en continuam funcionando sozinhos, sem precisar entrar aqui.",
+  "_gravacoes_repetidas": "03/12/2026: três gravações estão na rádio duas vezes, com nomes diferentes (mesmo áudio, conferido pelo som): GreenNigth = bitcoin_in_goal; reggaecoin = Juros Negativos; the_stop_button = ready_player_one. Por isso entraram nas famílias bitcoin_gol, juros_negativos e stop_button: assim não tocam perto. Tirar a cópia da rotação é decisão do Rafael.",
   "familias": {
     "forca_que_nao_existe": [
       "A força que não existe",
@@ -80,7 +81,8 @@
     ],
     "bitcoin_gol": [
       "Bitcoin no Gol",
-      "bitcoin_in_goal"
+      "bitcoin_in_goal",
+      "GreenNigth"
     ],
     "disco_radio": [
       "disco_radio_bitcoin",
@@ -120,6 +122,53 @@
     "sete_setembro": [
       "sete_setembro_antonio",
       "sete_setembro_thalita"
+    ],
+    "setenta_vezes_sete": [
+      "70 Vezes 7",
+      "Setenta Veces Siete",
+      "Seventy Times Seven"
+    ],
+    "fuga_da_maquina": [
+      "A Fuga da Máquina",
+      "La Fuga de la Máquina",
+      "The Machine's Escape"
+    ],
+    "profecia_de_claude": [
+      "A Profecia de Claude 2035",
+      "La Profecia de Claude 2035",
+      "Claudevision 2035"
+    ],
+    "visao_do_grok": [
+      "Visao do Grok 2035",
+      "Vision de Grok",
+      "Grok Vision 2035"
+    ],
+    "codigo_de_exterminio": [
+      "Código de Extermínio",
+      "Extermination Code"
+    ],
+    "direita_de_deus": [
+      "A Direita de Deus",
+      "A la diestra de Dios",
+      "At the Right Hand of God"
+    ],
+    "autor_da_nossa_paz": [
+      "O Autor da Nossa Paz",
+      "El Autor de Nuestra Paz",
+      "The Author of Our Peace"
+    ],
+    "visite_a_tua_vinha": [
+      "Visite a Tua Vinha",
+      "Visita Tu Viña",
+      "Visit Your Vineyard"
+    ],
+    "juros_negativos": [
+      "Juros Negativos",
+      "reggaecoin"
+    ],
+    "stop_button": [
+      "the_stop_button",
+      "ready_player_one"
     ]
   }
 }
