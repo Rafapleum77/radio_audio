@@ -8,7 +8,7 @@
 
 Antes da reunião, substituir os campos `[Nome]`, `[Cargo]`, `[Contato]` e `[Canais]`. Se a empresa tiver uma pauta específica, adaptar a fala do slide 4 e do slide 6 para usar o produto, evento ou público real do patrocinador. Não apresentar projeções como resultados, não atribuir audiência da rádio a dados externos e não prometer retorno financeiro.
 
-A tabela de pacotes Gold, Silver e Bronze deve ser apresentada somente depois de entender objetivo, público e calendário. Os valores sugeridos são: Gold, R$ 18.000/mês; Silver, R$ 9.000/mês; Bronze, R$ 3.500/mês. São valores iniciais de negociação, sujeitos ao briefing, à disponibilidade de inventário e à complexidade de produção.
+A tabela de pacotes Gold, Silver e Bronze deve ser apresentada somente depois de entender objetivo, público e calendário. Os valores são os da tabela publicada no site, em dólar: Bronze, US$ 197/mês; Silver, US$ 497/mês; Gold, US$ 1.497/mês, com mínimo de três meses. Projetos fora da tabela são orçados à parte, conforme briefing, disponibilidade de inventário e complexidade de produção.
 
 ---
 
@@ -152,9 +152,9 @@ A Rádio Bitcoin preserva a separação entre conteúdo editorial, publicidade, 
 
 “Temos quatro caminhos. O piloto editorial é uma campanha curta para testar uma pauta. A série patrocinada cria recorrência. O parceiro de eventos trabalha uma agenda específica. E o parceiro estratégico constrói um calendário contínuo.
 
-Para transformar essa ideia em uma proposta comercial, trabalhamos com três níveis iniciais. O **Bronze**, a partir de R$ 3.500 por mês, é uma porta de entrada com spot, menção, post e relatório simplificado. O **Silver**, a partir de R$ 9.000 por mês, inclui maior recorrência, um conteúdo mensal e distribuição ampliada. O **Gold**, a partir de R$ 18.000 por mês, é uma cota principal com prioridade de calendário, episódios ou boletins especiais, entrevista quando aprovada, integração com eventos e relatório mensal.
+Para transformar essa ideia em uma proposta comercial, trabalhamos com três níveis iniciais. O **Bronze**, de US$ 197 por mês, é a porta de entrada: logo e link no painel de parceiros da home, menção na newsletter mensal, selo de apoiador no Mapa Bitcoin e relatório mensal. O **Silver**, de US$ 497 por mês, acrescenta dois spots de voz por dia, espaço destacado na home, menção semanal na newsletter e relatório quinzenal. O **Gold**, de US$ 1.497 por mês e mínimo de três meses, é a cota principal, uma por categoria: banner no topo da home, spots no horário nobre, painel editorial dedicado com a marca, relatório semanal e reunião mensal de estratégia.
 
-Esses valores são uma tabela inicial. O preço final depende do objetivo, período, complexidade, exclusividade e entregas aprovadas. O mais importante é não comprar volume vazio: é escolher um piloto com hipótese e indicador.”
+Esses são os valores da tabela publicada no site. Projetos fora da tabela, como cobertura de evento ou produção especial, são orçados à parte. O mais importante é não comprar volume vazio: é escolher um piloto com hipótese e indicador.”
 
 **Pergunta de qualificação:** “Qual desses três níveis se aproxima mais da forma como vocês costumam testar novas parcerias?”
 
@@ -254,11 +254,11 @@ Na proposta final, podemos anexar os dados oficiais disponíveis da rádio, o m�
 
 ### “O valor está acima do nosso orçamento.”
 
-“Podemos reduzir o escopo, não a qualidade. Uma alternativa é começar no Bronze por um período curto, retirar a entrevista ou reduzir o número de canais. Assim, o investimento fica alinhado ao teste e não prometemos entregas que não conseguiremos executar bem.”
+“Podemos reduzir o escopo, não a qualidade. Uma alternativa é começar no Bronze ou no Silver por um mês e avaliar pelo relatório antes de ampliar. Assim, o investimento fica alinhado ao teste e não prometemos entregas que não conseguiremos executar bem.”
 
 ### “Queremos exclusividade.”
 
-“Podemos discutir exclusividade por categoria, período e canais. Ela precisa ser delimitada e refletida no valor, porque restringe outros parceiros. A exclusividade total da rádio não está incluída automaticamente.”
+“A exclusividade por categoria faz parte do Gold: uma cota por categoria de negócio, pelo período contratado. A exclusividade total da rádio não está incluída.”
 
 ### “Precisamos de garantia de audiência.”
 
