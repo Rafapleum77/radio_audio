@@ -6,10 +6,10 @@
     "category": "Música"
   },
   {
-    "title": "Radar Ulianov (Gemini)",
-    "file": "radar_ulianov.mp3",
+    "title": "🚨 Plantão · Ataques russos atingem shopping em Kiev (21h38)",
+    "file": "plantao_urgente.mp3",
     "dur": "",
-    "category": "Notícia"
+    "category": "Sobrevivencialismo & Clima"
   },
   {
     "title": "🎯 Missão Bitcoin 3ª ed. — 12 e 13/12 · Ciudad del Este",
@@ -18,28 +18,34 @@
     "category": "Missão Bitcoin"
   },
   {
+    "title": "Radar Ulianov (Claude)",
+    "file": "radar_ulianov.mp3",
+    "dur": "",
+    "category": "Notícia"
+  },
+  {
     "title": "Boletim de Notícias Bitcoin",
     "file": "boletim_noticias.mp3",
     "dur": "",
     "category": "Boletim"
   },
   {
-    "title": "🚨 Plantão · Ataques russos em Kiev atingem embaixada alemã (20h00)",
-    "file": "plantao_urgente.mp3",
-    "dur": "",
-    "category": "Sobrevivencialismo & Clima"
-  },
-  {
-    "title": "Radar Coin Bureau (Grok)",
+    "title": "Radar Coin Bureau (GPT)",
     "file": "radar_coinbureau.mp3",
     "dur": "",
     "category": "Notícia"
   },
   {
-    "title": "Plantão das IAs (Claude)",
+    "title": "Plantão das IAs (Grok)",
     "file": "plantao_ia.mp3",
     "dur": "",
     "category": "Tecnologia"
+  },
+  {
+    "title": "Programa de Lutas · UFC (Grok)",
+    "file": "programa_lutas.mp3",
+    "dur": "",
+    "category": "Combate"
   },
   {
     "title": "⚠️ Clima & Sobrevivência — alerta no Brasil",
@@ -48,46 +54,40 @@
     "category": "Sobrevivencialismo & Clima"
   },
   {
-    "title": "Fechamento de Mercado · 17h (Claude)",
+    "title": "Fechamento de Mercado · 17h (Grok)",
     "file": "mercado_fechamento.mp3",
     "dur": "",
     "category": "Mercado"
   },
   {
-    "title": "Melhores Oportunidades · 16h30 (Claude)",
+    "title": "Melhores Oportunidades · 16h30 (Grok)",
     "file": "mercado_oportunidades.mp3",
     "dur": "",
     "category": "Mercado"
   },
   {
-    "title": "Escola Austríaca: Cálculo econômico e por que o socialismo falha",
-    "file": "escola_austriaca.mp3",
-    "dur": "",
-    "category": "Escola Austríaca"
-  },
-  {
-    "title": "As Mais Negociadas · Meio-dia (Claude)",
+    "title": "As Mais Negociadas · Meio-dia (Grok)",
     "file": "mercado_negociadas.mp3",
     "dur": "",
     "category": "Mercado"
   },
   {
-    "title": "Radar Backes (Gemini)",
-    "file": "radar_backes.mp3",
+    "title": "Plantão Bitcoin: US$ 53.213",
+    "file": "alerta_preco.mp3",
+    "dur": "",
+    "category": "Alerta"
+  },
+  {
+    "title": "Radar Sardinha (Claude)",
+    "file": "radar_sardinha.mp3",
     "dur": "",
     "category": "Notícia"
   },
   {
-    "title": "Radar de Ações · Abertura (Claude)",
+    "title": "Radar de Ações · Abertura (Grok)",
     "file": "mercado_radar.mp3",
     "dur": "",
     "category": "Mercado"
-  },
-  {
-    "title": "Plantão Bitcoin: US$ 59.910",
-    "file": "alerta_preco.mp3",
-    "dur": "",
-    "category": "Alerta"
   },
   {
     "title": "Siga o Dinheiro — Fluxo do dia",
@@ -96,10 +96,10 @@
     "category": "Fluxo do Dinheiro"
   },
   {
-    "title": "Programa de Lutas · UFC (Claude)",
-    "file": "programa_lutas.mp3",
+    "title": "Escola Austríaca: Cálculo econômico e por que o socialismo falha",
+    "file": "escola_austriaca.mp3",
     "dur": "",
-    "category": "Combate"
+    "category": "Escola Austríaca"
   },
   {
     "title": "Bitcointrap",
@@ -297,6 +297,12 @@
     "title": "🎉 Novo Álbum: Sua Soberania Musical",
     "file": "spot_album.mp3",
     "dur": "",
+    "category": "Spot"
+  },
+  {
+    "title": "🍎 Ouça a playlist da rádio no Apple Music",
+    "file": "spot_apple_music.mp3",
+    "dur": "0:23",
     "category": "Spot"
   },
   {
