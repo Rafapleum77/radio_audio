@@ -32,7 +32,27 @@
   <podcast:value type="lightning" method="lnaddress" suggested="0.00000005000">
     <podcast:valueRecipient name="Rádio Bitcoin.org" type="lnaddress" address="texugorecords@walletofsatoshi.com" split="100"/>
   </podcast:value>
-  <lastBuildDate>Fri, 04 Dec 2026 10:05:05 -0300</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 13:05:06 -0300</lastBuildDate>
+  <item>
+    <title>Siga o Dinheiro — 04/12/2026 13:05</title>
+    <description>O fluxo do dinheiro do dia, explicado.</description>
+    <itunes:summary>O fluxo do dinheiro do dia, explicado.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-04_1305_fluxo_dinheiro.mp3" length="1152356" type="audio/mpeg"/>
+    <guid isPermaLink="false">e50e48632ad2787a9f9e06bc08070705</guid>
+    <pubDate>Fri, 04 Dec 2026 13:05:06 -0300</pubDate>
+    <itunes:duration>00:01:12</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Missão Bitcoin — 04/12/2026 13:05</title>
+    <description>A missão em campo: Bitcoin no mundo real.</description>
+    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-04_1305_missao_bitcoin_cde.mp3" length="342351" type="audio/mpeg"/>
+    <guid isPermaLink="false">4178e7eb60d02742b25112b9b0c27cb5</guid>
+    <pubDate>Fri, 04 Dec 2026 13:05:06 -0300</pubDate>
+    <itunes:duration>00:00:21</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Boletim de Notícias Bitcoin — 04/12/2026 10:05</title>
     <description>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</description>
@@ -3011,26 +3031,6 @@
     <guid isPermaLink="false">e8ca6011f42df147c3037f5beb5d2647</guid>
     <pubDate>Fri, 13 Nov 2026 10:05:05 -0300</pubDate>
     <itunes:duration>00:00:59</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Plantão Bitcoin — 13/11/2026 10:05</title>
-    <description>Alerta de preço: o que aconteceu e por quê.</description>
-    <itunes:summary>Alerta de preço: o que aconteceu e por quê.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-13_1005_alerta_preco.mp3" length="527089" type="audio/mpeg"/>
-    <guid isPermaLink="false">c3cf0caa1a9ca537b86ff81772412c7e</guid>
-    <pubDate>Fri, 13 Nov 2026 10:05:05 -0300</pubDate>
-    <itunes:duration>00:00:32</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Missão Bitcoin — 13/11/2026 10:05</title>
-    <description>A missão em campo: Bitcoin no mundo real.</description>
-    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-13_1005_missao_bitcoin_cde.mp3" length="321035" type="audio/mpeg"/>
-    <guid isPermaLink="false">005261fb7db928b708e4ea9de409871e</guid>
-    <pubDate>Fri, 13 Nov 2026 10:05:05 -0300</pubDate>
-    <itunes:duration>00:00:20</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
