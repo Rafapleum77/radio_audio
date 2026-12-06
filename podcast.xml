@@ -32,7 +32,27 @@
   <podcast:value type="lightning" method="lnaddress" suggested="0.00000005000">
     <podcast:valueRecipient name="Rádio Bitcoin.org" type="lnaddress" address="texugorecords@walletofsatoshi.com" split="100"/>
   </podcast:value>
-  <lastBuildDate>Sun, 06 Dec 2026 10:05:04 -0300</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 13:05:05 -0300</lastBuildDate>
+  <item>
+    <title>Siga o Dinheiro — 06/12/2026 13:05</title>
+    <description>O fluxo do dinheiro do dia, explicado.</description>
+    <itunes:summary>O fluxo do dinheiro do dia, explicado.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-06_1305_fluxo_dinheiro.mp3" length="1347543" type="audio/mpeg"/>
+    <guid isPermaLink="false">f025be21a348fd31f3d654dba519d536</guid>
+    <pubDate>Sun, 06 Dec 2026 13:05:05 -0300</pubDate>
+    <itunes:duration>00:01:24</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Missão Bitcoin — 06/12/2026 13:05</title>
+    <description>A missão em campo: Bitcoin no mundo real.</description>
+    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-06_1305_missao_bitcoin_cde.mp3" length="293450" type="audio/mpeg"/>
+    <guid isPermaLink="false">a135b2f54e51590953fa947eee119470</guid>
+    <pubDate>Sun, 06 Dec 2026 13:05:05 -0300</pubDate>
+    <itunes:duration>00:00:18</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Plantão Bitcoin — 06/12/2026 10:05</title>
     <description>Alerta de preço: o que aconteceu e por quê.</description>
@@ -3011,26 +3031,6 @@
     <guid isPermaLink="false">db06d7125aff9a772b0997b727f20c34</guid>
     <pubDate>Sun, 15 Nov 2026 13:05:05 -0300</pubDate>
     <itunes:duration>00:00:21</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Boletim de Notícias Bitcoin — 15/11/2026 10:05</title>
-    <description>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</description>
-    <itunes:summary>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-15_1005_boletim_noticias.mp3" length="929166" type="audio/mpeg"/>
-    <guid isPermaLink="false">225f4da1fba48929aea3be1294fcfb7c</guid>
-    <pubDate>Sun, 15 Nov 2026 10:05:05 -0300</pubDate>
-    <itunes:duration>00:00:58</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Radar de Mercado — 15/11/2026 10:05</title>
-    <description>Leitura do mercado cripto: para onde o dinheiro está indo.</description>
-    <itunes:summary>Leitura do mercado cripto: para onde o dinheiro está indo.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-15_1005_radar_coinbureau.mp3" length="1093842" type="audio/mpeg"/>
-    <guid isPermaLink="false">ae2b3eee58d41db4d46c4906dab06310</guid>
-    <pubDate>Sun, 15 Nov 2026 10:05:05 -0300</pubDate>
-    <itunes:duration>00:01:08</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
