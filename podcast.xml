@@ -32,7 +32,17 @@
   <podcast:value type="lightning" method="lnaddress" suggested="0.00000005000">
     <podcast:valueRecipient name="Rádio Bitcoin.org" type="lnaddress" address="texugorecords@walletofsatoshi.com" split="100"/>
   </podcast:value>
-  <lastBuildDate>Mon, 07 Dec 2026 17:05:05 -0300</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 18:05:05 -0300</lastBuildDate>
+  <item>
+    <title>Missão Bitcoin — 07/12/2026 18:05</title>
+    <description>A missão em campo: Bitcoin no mundo real.</description>
+    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-07_1805_missao_bitcoin_cde.mp3" length="298465" type="audio/mpeg"/>
+    <guid isPermaLink="false">8fa1243a18ec567ef5997768b78406d0</guid>
+    <pubDate>Mon, 07 Dec 2026 18:05:05 -0300</pubDate>
+    <itunes:duration>00:00:18</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Fechamento de Mercado — 07/12/2026 17:05</title>
     <description>Como o dia terminou nas bolsas e no Bitcoin.</description>
@@ -3021,16 +3031,6 @@
     <guid isPermaLink="false">d8807669c805a2b77735a2bc38e161e7</guid>
     <pubDate>Mon, 16 Nov 2026 13:05:06 -0300</pubDate>
     <itunes:duration>00:00:21</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Radar de Mercado — 16/11/2026 10:05</title>
-    <description>Leitura do mercado cripto: para onde o dinheiro está indo.</description>
-    <itunes:summary>Leitura do mercado cripto: para onde o dinheiro está indo.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-16_1005_radar_coinbureau.mp3" length="1058733" type="audio/mpeg"/>
-    <guid isPermaLink="false">067484e942d11c88bca599c1d70b3437</guid>
-    <pubDate>Mon, 16 Nov 2026 10:05:05 -0300</pubDate>
-    <itunes:duration>00:01:06</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
