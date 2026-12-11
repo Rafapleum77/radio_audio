@@ -32,7 +32,17 @@
   <podcast:value type="lightning" method="lnaddress" suggested="0.00000005000">
     <podcast:valueRecipient name="Rádio Bitcoin.org" type="lnaddress" address="texugorecords@walletofsatoshi.com" split="100"/>
   </podcast:value>
-  <lastBuildDate>Fri, 11 Dec 2026 17:05:02 -0300</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 18:05:06 -0300</lastBuildDate>
+  <item>
+    <title>Missão Bitcoin — 11/12/2026 18:05</title>
+    <description>A missão em campo: Bitcoin no mundo real.</description>
+    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-11_1805_missao_bitcoin_cde.mp3" length="336082" type="audio/mpeg"/>
+    <guid isPermaLink="false">71cccb6d36bac382cafc88f87c02ddf4</guid>
+    <pubDate>Fri, 11 Dec 2026 18:05:06 -0300</pubDate>
+    <itunes:duration>00:00:21</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Fechamento de Mercado — 11/12/2026 17:05</title>
     <description>Como o dia terminou nas bolsas e no Bitcoin.</description>
@@ -3021,16 +3031,6 @@
     <guid isPermaLink="false">a8fadad8cd6002551099acd2325f35fa</guid>
     <pubDate>Fri, 20 Nov 2026 22:05:05 -0300</pubDate>
     <itunes:duration>00:01:16</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Missão Bitcoin — 20/11/2026 22:05</title>
-    <description>A missão em campo: Bitcoin no mundo real.</description>
-    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-20_2205_missao_bitcoin_cde.mp3" length="298465" type="audio/mpeg"/>
-    <guid isPermaLink="false">facd0efb7cea6945631de39693055c92</guid>
-    <pubDate>Fri, 20 Nov 2026 22:05:05 -0300</pubDate>
-    <itunes:duration>00:00:18</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
