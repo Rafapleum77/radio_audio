@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a0a0b">
+<title>Rádio Bitcoin — novo início (teste)</title>
+<link rel="icon" type="image/png" href="/icon-192.png">
+<script data-goatcounter="https://radiobitcoinorg.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+:root{--f:#0a0a0b;--t:#ece7de;--d:#968e80;--o:#f2a900;--c:#3cc4f5;--v:#3ddc84;--r:#ff6b6b;--l:rgba(255,255,255,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+body{background:var(--f);color:var(--t);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding-bottom:96px;-webkit-text-size-adjust:100%}
+a{color:inherit}
+button,select{font:inherit;color:inherit}
+.tela{max-width:720px;margin:0 auto}
+header{display:flex;align-items:center;gap:12px;padding:16px 20px 8px}
+header img{width:40px;height:40px;border-radius:50%}
+header b{font-size:18px}
+header .teste{font-size:11px;color:var(--o);border:1px solid var(--o);border-radius:99px;padding:1px 8px}
+header .vivo{margin-left:auto;font-size:12px;color:var(--d)}
+header .vivo i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--v);margin-right:6px}
+nav{position:sticky;top:0;z-index:5;background:var(--f);display:flex;gap:22px;overflow-x:auto;padding:0 20px;border-bottom:1px solid var(--l);scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:none;background:none;border:0;border-bottom:2px solid transparent;color:var(--d);font-size:15px;font-weight:600;line-height:1;padding:15px 0 13px;cursor:pointer}
+nav button[aria-selected=true]{color:var(--t);border-bottom-color:var(--o)}
+main{padding:0 20px;min-height:60vh}
+h2{font-size:26px;line-height:1.2;margin:24px 0 2px}
+h3{display:flex;align-items:baseline;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--o);margin:30px 0 4px}
+h3 button{margin-left:auto;background:none;border:0;color:var(--d);font-size:13px;letter-spacing:0;text-transform:none;cursor:pointer}
+.sub{color:var(--d);font-size:14px}
+.escolha{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.escolha button{background:none;border:1px solid var(--l);border-radius:99px;padding:8px 14px;font-size:14px;cursor:pointer}
+.escolha button[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#111;font-weight:600}
+.item{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--l);text-decoration:none}
+.item .e{font-size:23px;width:44px;text-align:center;flex:none}
+.item img{width:44px;height:44px;border-radius:6px;object-fit:cover;flex:none}
+.item .c{min-width:0;flex:1}
+.item b{display:block;font-size:16px;font-weight:600}
+.item small{display:block;color:var(--d);font-size:13px}
+.item small a{color:var(--c);text-decoration:none;padding:6px 0;display:inline-block}
+.item .s{color:var(--d);font-size:20px}
+.destaque{display:block;text-decoration:none;margin-top:10px}
+.destaque img{width:calc(100% + 40px);margin:0 -20px;aspect-ratio:16/9;object-fit:cover;display:block;background:#161618}
+.destaque b{display:block;font-size:19px;line-height:1.3;margin-top:10px}
+.destaque small{color:var(--d);font-size:13px}
+.fita{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:8px -20px 0;padding:0 20px 8px;scrollbar-width:none}
+.fita::-webkit-scrollbar{display:none}
+.fita a{flex:0 0 200px;scroll-snap-align:start;text-decoration:none;min-width:0}
+.fita img{width:200px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#161618;display:block}
+.fita span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;margin-top:6px;line-height:1.35}
+.grande{font-size:40px;font-weight:700;line-height:1.1;margin-top:6px;letter-spacing:-.01em}
+.sobe{color:var(--v)}.desce{color:var(--r)}
+.numeros{display:flex;gap:28px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--l)}
+.numeros div small{display:block;color:var(--d);font-size:12px}
+.numeros div b{font-size:19px}
+select{background:none;border:0;border-bottom:1px solid var(--o);padding:2px 0;font-size:15px}
+select option{background:#161618}
+.botao{display:block;width:100%;margin:12px 0 0;background:none;border:1px solid var(--o);color:var(--o);border-radius:99px;padding:12px;font-weight:600;cursor:pointer}
+iframe.radar{width:calc(100% + 40px);margin:12px -20px 0;height:420px;border:0;display:block}
+.aviso{color:var(--d);font-size:14px;padding:14px 0}
+footer{padding:34px 20px 20px;color:var(--d);font-size:13px;display:flex;flex-wrap:wrap;gap:8px 18px}
+footer a{text-decoration:underline}
+footer button{background:none;border:0;color:var(--o);cursor:pointer;font-size:13px}
+footer p{width:100%}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:6;background:#121214;border-top:1px solid var(--l);padding:10px 16px calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:center}
+.barra div.in{display:flex;align-items:center;gap:14px;width:100%;max-width:680px}
+#bPlay{width:46px;height:46px;border-radius:50%;background:var(--o);border:0;display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer}
+#bPlay:after{content:"";border-left:14px solid #111;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:3px}
+#bPlay.tocando:after{border:0;width:14px;height:16px;margin:0;border-left:5px solid #111;border-right:5px solid #111}
+.barra .txt{min-width:0;flex:1}
+.barra b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.barra small{color:var(--d);font-size:12px}
+.barra a{flex:none;font-size:13px;color:var(--c);text-decoration:none;padding:8px 0}
+:focus-visible{outline:2px solid var(--o);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="tela">
+<header><img src="data:image/jpeg;base64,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" alt="Rádio Bitcoin"><b>Rádio Bitcoin</b><span class="teste">teste</span><span class="vivo"><i></i>ao vivo</span></header>
+<nav id="abas" role="tablist"></nav>
+<main id="conteudo"></main>
+<footer>
+  <a href="/">Site atual</a><a href="/links/">Onde ouvir</a><a href="/privacidade.html">Privacidade</a>
+  <button data-limpa>Limpar minhas preferências</button>
+  <p>Sem cadastro: suas escolhas ficam só neste aparelho.</p>
+</footer>
+</div>
+<div class="barra"><div class="in">
+  <button id="bPlay" aria-label="Ouvir ao vivo"></button>
+  <div class="txt"><b id="bTitulo">Ouvir a rádio ao vivo</b><small id="bSub">Rádio Bitcoin · 24 horas</small></div>
+  <a id="bApple" href="/r/apple?pl=pt&ref=novo" target="_blank" rel="noopener" data-t="ouvir">Apple Music</a>
+</div></div>
+<audio id="aud" preload="none"></audio>
+<noscript><p style="padding:20px">Ative o JavaScript ou use o <a href="/">site atual</a>.</p></noscript>
+<script>
+'use strict';
+const ABAS=[['para-voce','Para você'],['ouvir','Ouvir'],['noticias','Notícias'],['mercado','Mercado'],['tempo','Tempo'],['aprender','Aprender'],['parceiros','Parceiros']];
+const GOSTOS=[['ouvir','Música e rádio'],['trezoitao','Trezoitão'],['noticias','Notícias'],['mercado','Mercado'],['tempo','Tempo'],['aprender','Aprender'],['parceiros','Parceiros']];
+const ABA_DE={ouvir:'ouvir',trezoitao:'noticias',noticias:'noticias',mercado:'mercado',tempo:'tempo',aprender:'aprender',parceiros:'parceiros'};
+const STREAM='https://stream.radiobitcoin.org/radio', STATUS='https://stream.radiobitcoin.org/status-json.xsl';
+const APPLE_PL='/r/apple?pl=pt&ref=novo';
+const BYBIT='https://partner.bybit.com/b/aff_43677_161474?utm_source=radiobitcoin&utm_medium=parceiros&utm_campaign=partners';
+const REVOLUT='https://revolut.com/referral/?referral-code=rafael_d2_r9ya!JUL2-26-AR-BR-REMIT-1-H1&geo-redirect';
+const CIDADES={'Aracaju':[-10.91,-37.07],'Belém':[-1.46,-48.5],'Belo Horizonte':[-19.92,-43.94],'Boa Vista':[2.82,-60.67],'Brasília':[-15.78,-47.93],'Campo Grande':[-20.44,-54.65],'Cuiabá':[-15.6,-56.1],'Curitiba':[-25.43,-49.27],'Florianópolis':[-27.6,-48.55],'Fortaleza':[-3.72,-38.54],'Goiânia':[-16.68,-49.25],'João Pessoa':[-7.12,-34.86],'Macapá':[0.03,-51.07],'Maceió':[-9.65,-35.73],'Manaus':[-3.1,-60.02],'Natal':[-5.79,-35.21],'Palmas':[-10.18,-48.33],'Porto Alegre':[-30.03,-51.23],'Porto Velho':[-8.76,-63.9],'Recife':[-8.05,-34.9],'Rio Branco':[-9.97,-67.81],'Rio de Janeiro':[-22.91,-43.17],'Salvador':[-12.97,-38.5],'São Luís':[-2.53,-44.3],'São Paulo':[-23.55,-46.63],'Teresina':[-5.09,-42.8],'Vitória':[-20.32,-40.34],'Ciudad del Este':[-25.51,-54.61],'Assunção':[-25.28,-57.63]};
+
+/* preferências: só no aparelho */
+const CHAVE='rbNovoPrefs';
+let P={escolhas:[],toques:{},cidade:'São Paulo'};
+try{Object.assign(P,JSON.parse(localStorage.getItem(CHAVE)||'{}'))}catch(_){}
+if(!CIDADES[P.cidade])P.cidade='São Paulo';
+const salva=()=>{try{localStorage.setItem(CHAVE,JSON.stringify(P))}catch(_){}};
+const conta=c=>{try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:c,title:c,event:true})}catch(_){}};
+const soma=(tema,v)=>{if(!ABA_DE[tema])return;P.toques[tema]=(P.toques[tema]||0)+v;salva()};
+const nota=t=>(P.escolhas.includes(t)?3:0)+(P.toques[t]||0);
+
+/* utilidades */
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const seguro=u=>/^(https?:\/\/|\/)/i.test(u||'')?u:'#';
+const fora=u=>/^https?:/i.test(u)?' target="_blank" rel="noopener"':'';
+const guardado={};
+function dados(url,validade){ /* busca e reaproveita por alguns minutos */
+  const g=guardado[url];
+  if(g&&Date.now()-g.em<(validade||300000))return g.p;
+  const sep=url.includes('?')?'&':'?';
+  const p=fetch(url.startsWith('/')?url+sep+'t='+Math.floor(Date.now()/60000):url,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).catch(e=>{delete guardado[url];throw e});
+  guardado[url]={p,em:Date.now()};return p;
+}
+const quando=d=>{const x=new Date(String(d).length===10?d+'T12:00:00':d);return isNaN(x)?'':x.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})};
+const item=(e,t,s,href,tema)=>`<a class="item" href="${esc(seguro(href))}"${fora(href)} data-t="${tema}"><span class="e">${e}</span><span class="c"><b>${esc(t)}</b>${s?`<small>${esc(s)}</small>`:''}</span><span class="s">›</span></a>`;
+const lista=(l,tema,n)=>l.slice(0,n||l.length).map(x=>item(x[0],x[1],x[2],x[3],tema)).join('');
+
+const OUVIR=[['🎵','Todas as músicas','faixas autorais por tema e idioma','/musicas/'],['📅','Programação do dia','horários dos programas','/programacao.html'],['🎙️','Vote no melhor locutor IA','Claude, Gemini, GPT e Grok','/#locutores'],['📡','Outros lugares para ouvir','Alexa, TuneIn, Spotify e mais','/links/'],['📱','App da rádio no iPhone','grátis','/app/']];
+const MERCADO=[['🫧','Bolhas do mercado','ações e cripto ao vivo','/bolhas/'],['📈','Mercado ao vivo','painel completo','/mercado.html'],['💼','Carteira ao vivo','painel da carteira','/carteira.html'],['⚔️','Campeonato de IA','quatro inteligências na arena','/campeonato-ia.html'],['🟠','Nosso nó Bitcoin','sincronização e rede','/#btcNode']];
+const TEMPO=[['🎒','Painel do sobrevivente','reserva, preparação e checklist','/sobrevivencia.html']];
+const APRENDER=[['🔐','Recovery Kit','recuperação 100% offline','/recovery.html'],['📥','eBook grátis','10 erros de quem perde Bitcoin','/ebook.html'],['📘','Aprenda Bitcoin','do começo','/aprenda.html'],['🧡','Bitcoin para crianças','livros infantis','/livros/'],['🌎','Países Bitcoin Friendly','guia por país','/bitcoin-friendly.html'],['🗺️','Mapa Bitcoin','onde gastar seus sats','/mapa-bitcoin.html'],['🕯️','Capela','orações','/capela/']];
+const PARCEIROS=[['★','Bybit','exchange parceira · cash back',BYBIT],['₿','Bipa','compre Bitcoin com Pix','https://bipa.app/convite/BOECXA'],['🏦','Revolut','conta global · bônus pelo link',REVOLUT],['🪙','Stackbit','poupança em sats','https://stackbit.me'],['📲','Bitcan','app de Bitcoin','https://sucateirocripto.com'],['🎤','Missão Bitcoin','evento parceiro','https://missaobitcoin.com.br'],['📰','LiveCoins','mídia parceira','https://livecoins.com.br'],['👥','UaiBit','comunidade Bitcoin','https://www.instagram.com/uaibit/'],['🎓','Curso Soberania Digital','BIT ADICT','/curso.html'],['⚡','Ouvinte Fundador','apoie a rádio','/ouvinte-fundador.html'],['📣','Anuncie na rádio','formatos e valores','/anuncie.html'],['🏄','OndaCut','app de surf','/ondacut/']];
+
+/* módulos com dados */
+const canon=s=>(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\(.*?\)|!|\?|'/g,'').replace(/[^a-z0-9]/g,'');
+let noAr={titulo:'',faixa:null};
+async function atualizaNoAr(){
+  try{
+    const [st,lojas]=await Promise.all([fetch(STATUS,{cache:'no-store'}).then(r=>r.json()),dados('/lojas.json').catch(()=>null)]);
+    let f=st.icestats&&st.icestats.source;if(Array.isArray(f))f=f[0];
+    const t=((f&&f.title)||'').replace(/\s*[·\-]\s*R[áa]dio Bitcoin\s*$/i,'').trim();
+    if(!t)return;
+    noAr={titulo:t,faixa:(lojas&&lojas.faixas&&lojas.faixas[canon(t)])||null};
+    document.getElementById('bTitulo').textContent=t;
+    document.getElementById('bSub').textContent='No ar agora';
+    document.getElementById('bApple').href=(noAr.faixa&&noAr.faixa.apple)||APPLE_PL;
+    document.querySelectorAll('[data-noar]').forEach(pintaNoAr);
+    if('mediaSession'in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:t,artist:'Rádio Bitcoin'});
+  }catch(_){}
+}
+function pintaNoAr(el){
+  const f=noAr.faixa;
+  el.innerHTML=!noAr.titulo?'<p class="aviso">Toque no botão amarelo para ouvir ao vivo.</p>':
+   `<div class="item">${f&&f.art?`<img src="${esc(f.art)}" alt="">`:'<span class="e">📻</span>'}<span class="c"><b>${esc(noAr.titulo)}</b><small><a href="${esc(seguro((f&&f.apple)||APPLE_PL))}" target="_blank" rel="noopener" data-t="ouvir">Apple Music</a>${f&&f.spotify?` · <a href="${esc(seguro(f.spotify))}" target="_blank" rel="noopener" data-t="ouvir">Spotify</a>`:''}</small></span></div>`;
+}
+const MOD={
+  async lancamentos(el,n){
+    const l=await dados('/lojas.json');
+    el.innerHTML=(l.recentes||[]).map(k=>l.faixas[k]).filter(Boolean).slice(0,n||6).map(f=>`<div class="item">${f.art?`<img src="${esc(f.art)}" alt="" loading="lazy">`:'<span class="e">🎵</span>'}<span class="c"><b>${esc(f.t)}</b><small>${f.apple?`<a href="${esc(seguro(f.apple))}" target="_blank" rel="noopener" data-t="ouvir">Apple Music</a>`:''}${f.spotify?` · <a href="${esc(seguro(f.spotify))}" target="_blank" rel="noopener" data-t="ouvir">Spotify</a>`:''}</small></span></div>`).join('');
+  },
+  async shorts(el,n){
+    const d=await dados('/shorts.json');
+    el.innerHTML='<div class="fita">'+d.videos.filter(v=>v.tipo==='short').slice(0,n||12).map(v=>`<a href="https://youtu.be/${encodeURIComponent(v.id)}" target="_blank" rel="noopener" data-t="ouvir"><img src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/mqdefault.jpg" alt="" loading="lazy"><span>${esc(v.t.replace(/\s*[—-]\s*R[áa]dio Bitcoin\s*$/i,''))}</span></a>`).join('')+'</div>';
+  },
+  async trezoitao(el,n){
+    const d=await dados('/trezoitao.json'), v=(d.videos||[]), p=v[0]; if(!p)throw 0;
+    el.innerHTML=`<a class="destaque" href="https://www.youtube.com/watch?v=${encodeURIComponent(p.id)}" target="_blank" rel="noopener" data-t="trezoitao"><img src="https://i.ytimg.com/vi/${encodeURIComponent(p.id)}/hqdefault.jpg" alt=""><b>${esc(p.title)}</b><small>${quando(p.date)}</small></a>`+
+      v.slice(1,n||1).map(x=>item('▶️',x.title,quando(x.date),'https://www.youtube.com/watch?v='+x.id,'trezoitao')).join('');
+  },
+  async noticias(el,n){
+    const d=await dados('/livecoins.json');
+    el.innerHTML=(d.articles||[]).slice(0,n||8).map(a=>item('📰',a.title,[a.fonte,quando(a.date)].filter(Boolean).join(' · '),a.link,'noticias')).join('');
+  },
+  async bitcoin(el){
+    const [preco,bloco,medo]=await Promise.all([
+      dados('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,brl&include_24hr_change=true',120000).catch(()=>null),
+      dados('https://mempool.space/api/blocks/tip/height',120000).catch(()=>null),
+      dados('https://api.alternative.me/fng/',900000).catch(()=>null)]);
+    const b=preco&&preco.bitcoin, m=medo&&medo.data&&medo.data[0];
+    if(!b&&!bloco&&!m)throw 0;
+    const num=(x,c)=>x.toLocaleString('pt-BR',{style:'currency',currency:c,maximumFractionDigits:0});
+    const var24=b?b.usd_24h_change:null;
+    el.innerHTML=(b?`<p class="grande">${num(b.usd,'USD')}</p>`:'<p class="aviso">Preço indisponível agora.</p>')+
+     `<div class="numeros">${b?`<div><small>Em reais</small><b>${num(b.brl,'BRL')}</b></div>`:''}${var24!=null?`<div><small>24 horas</small><b class="${var24>=0?'sobe':'desce'}">${var24>=0?'+':''}${var24.toFixed(2).replace('.',',')}%</b></div>`:''}${bloco?`<div><small>Bloco</small><b>${Number(bloco).toLocaleString('pt-BR')}</b></div>`:''}${m?`<div><small>Medo e ganância</small><b>${esc(m.value)}</b></div>`:''}</div>`;
+  },
+  async tempo(el,n){
+    const outras=['São Paulo','Rio de Janeiro','Brasília','Vitória','Porto Alegre','Recife','Manaus','Ciudad del Este'].filter(c=>c!==P.cidade).slice(0,n==null?5:n);
+    const nomes=[P.cidade,...outras];
+    const u='https://api.open-meteo.com/v1/forecast?latitude='+nomes.map(c=>CIDADES[c][0]).join(',')+'&longitude='+nomes.map(c=>CIDADES[c][1]).join(',')+'&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=1';
+    let d=await dados(u,600000); if(!Array.isArray(d))d=[d];
+    const ceu=c=>c===0?'☀️':c<=2?'🌤️':c===3?'☁️':c<=48?'🌫️':c<=67?'🌧️':c<=77?'❄️':c<=82?'🌦️':'⛈️';
+    const g=x=>Math.round(x)+'°';
+    const um=d[0];
+    el.innerHTML=`<p class="sub">Sua cidade: <select data-cidade>${Object.keys(CIDADES).sort((a,b)=>a.localeCompare(b,'pt')).map(c=>`<option${c===P.cidade?' selected':''}>${c}</option>`).join('')}</select></p>
+      <p class="grande">${ceu(um.current.weather_code)} ${g(um.current.temperature_2m)}</p>
+      <div class="numeros"><div><small>Máxima</small><b>${g(um.daily.temperature_2m_max[0])}</b></div><div><small>Mínima</small><b>${g(um.daily.temperature_2m_min[0])}</b></div><div><small>Chance de chuva</small><b>${um.daily.precipitation_probability_max[0]??'—'}%</b></div></div>`+
+      d.slice(1).map((x,i)=>`<div class="item"><span class="e">${ceu(x.current.weather_code)}</span><span class="c"><b>${esc(outras[i])}</b><small>${g(x.daily.temperature_2m_min[0])} a ${g(x.daily.temperature_2m_max[0])}</small></span><b>${g(x.current.temperature_2m)}</b></div>`).join('');
+  }
+};
+function radar(el){
+  el.innerHTML='<button class="botao" data-radar>Abrir o radar de chuva</button>';
+}
+
+/* montagem das abas */
+let fila=[];
+function modulo(nome,n){const id='m'+fila.length;fila.push([id,nome,n]);return `<div id="${id}"><p class="aviso">Carregando…</p></div>`}
+const secao=(titulo,corpo,aba)=>`<section><h3>${titulo}${aba?`<button data-aba="${aba}">ver tudo ›</button>`:''}</h3>${corpo}</section>`;
+const NOAR='<div data-noar></div>';
+const PARA={
+  ouvir:c=>secao('No ar agora',NOAR,c)+secao('Últimos lançamentos',modulo('lancamentos',3),c),
+  trezoitao:c=>secao('Trezoitão',modulo('trezoitao',1),c),
+  noticias:c=>secao('Notícias',modulo('noticias',3),c),
+  mercado:c=>secao('Bitcoin agora',modulo('bitcoin'),c),
+  tempo:c=>secao('Tempo',modulo('tempo',0),c),
+  aprender:c=>secao('Aprender',lista(APRENDER,'aprender',3),c),
+  parceiros:c=>secao('Parceiros',lista(PARCEIROS,'parceiros',3),c)
+};
+const TELA={
+  'para-voce'(){
+    const meus=GOSTOS.map((g,i)=>({t:g[0],n:nota(g[0]),i})).filter(x=>x.n>0).sort((a,b)=>b.n-a.n||a.i-b.i).slice(0,4).map(x=>x.t);
+    const base=['ouvir','trezoitao','mercado','noticias']; /* um toque só não encolhe a página: sem escolha marcada, completa até 4 */
+    const temas=P.escolhas.length?meus:[...meus,...base.filter(t=>!meus.includes(t))].slice(0,4);
+    const frase=P.escolhas.length?'Só o que você escolheu e abre.':meus.length?'O que você abre vem primeiro. Toque para escolher.':'O que você quer ver primeiro? Toque (pode pular).';
+    return `<h2>Para você</h2><p class="sub">${frase}</p>
+      <div class="escolha">${GOSTOS.map(([k,v])=>`<button data-gosto="${k}" aria-pressed="${P.escolhas.includes(k)}">${v}</button>`).join('')}</div>`+
+      temas.map(t=>PARA[t](ABA_DE[t])).join('');
+  },
+  ouvir:()=>'<h2>Ouvir</h2>'+secao('No ar agora',NOAR)+secao('Últimos lançamentos',modulo('lancamentos',6))+secao('Shorts da rádio',modulo('shorts',12))+secao('Mais',lista(OUVIR,'ouvir')),
+  noticias:()=>'<h2>Notícias</h2>'+secao('Trezoitão',modulo('trezoitao',4))+secao('Cripto e mercado',modulo('noticias',8)),
+  mercado:()=>'<h2>Mercado</h2>'+secao('Bitcoin agora',modulo('bitcoin'))+secao('Ferramentas',lista(MERCADO,'mercado')),
+  tempo:()=>'<h2>Tempo</h2>'+secao('Agora',modulo('tempo',5))+secao('Radar de chuva','<div id="radar"></div>')+secao('Preparação',lista(TEMPO,'tempo')),
+  aprender:()=>'<h2>Aprender</h2>'+secao('Comece por aqui',lista(APRENDER,'aprender')),
+  parceiros:()=>'<h2>Parceiros</h2><p class="sub">Quem apoia a rádio. Alguns links dão bônus e ajudam a manter a rádio no ar.</p>'+secao('Contas e parceiros',lista(PARCEIROS,'parceiros'))
+};
+const abaAtual=()=>{const a=location.hash.slice(1);return TELA[a]?a:'para-voce'};
+function carrega(){
+  fila.forEach(([id,nome,n])=>{const el=document.getElementById(id);if(!el)return;
+    MOD[nome](el,n).catch(()=>{el.innerHTML='<p class="aviso">Não carregou agora. <a href="/">Ver no site atual</a></p>'})});
+}
+function desenha(){
+  const aba=abaAtual(); fila=[];
+  const nav=document.getElementById('abas');
+  nav.innerHTML=ABAS.map(([k,v])=>`<button role="tab" aria-selected="${k===aba}" data-aba="${k}">${v}</button>`).join('');
+  const sel=nav.querySelector('[aria-selected=true]');
+  nav.scrollLeft=sel.offsetLeft-nav.clientWidth/2+sel.clientWidth/2;
+  document.getElementById('conteudo').innerHTML=TELA[aba]();
+  const r=document.getElementById('radar'); if(r)radar(r);
+  document.querySelectorAll('[data-noar]').forEach(pintaNoAr);
+  carrega();
+}
+function vai(aba){
+  if(aba!=='para-voce'){soma(aba==='noticias'?'noticias':aba,.5);conta('novo/aba/'+aba)}
+  if(abaAtual()===aba)desenha(); else location.hash=aba;
+  window.scrollTo(0,0);
+}
+
+/* toques */
+document.addEventListener('click',ev=>{
+  const el=ev.target.closest('[data-aba],[data-gosto],[data-limpa],[data-radar],[data-t]'); if(!el)return;
+  if(el.dataset.aba)return vai(el.dataset.aba);
+  if(el.dataset.gosto){const k=el.dataset.gosto;
+    if(P.escolhas.includes(k)){P.escolhas=P.escolhas.filter(x=>x!==k);delete P.toques[k]}else{P.escolhas.push(k);conta('novo/gosto/'+k)}
+    salva();const y=window.scrollY;desenha();window.scrollTo(0,y);return}
+  if('limpa'in el.dataset){P={escolhas:[],toques:{},cidade:P.cidade};try{localStorage.removeItem(CHAVE)}catch(_){}desenha();window.scrollTo(0,0);return}
+  if('radar'in el.dataset){const [la,lo]=CIDADES[P.cidade];
+    document.getElementById('radar').innerHTML=`<iframe class="radar" title="Radar de chuva" loading="lazy" src="https://embed.windy.com/embed2.html?lat=${la}&lon=${lo}&detailLat=${la}&detailLon=${lo}&zoom=6&level=surface&overlay=radar&menu=&type=map&location=coordinates&metricWind=km%2Fh&metricTemp=%C2%B0C&radarRange=-1"></iframe>`;
+    soma('tempo',1);conta('novo/radar');return}
+  if(el.dataset.t){soma(el.dataset.t,1);conta('novo/toque/'+el.dataset.t)}
+});
+document.addEventListener('change',ev=>{const s=ev.target.closest('[data-cidade]');if(!s)return;P.cidade=s.value;soma('tempo',1);const y=window.scrollY;desenha();window.scrollTo(0,y)});
+
+/* rádio */
+const aud=document.getElementById('aud'), bPlay=document.getElementById('bPlay');
+function parar(){aud.pause();aud.removeAttribute('src');aud.load();bPlay.classList.remove('tocando');bPlay.setAttribute('aria-label','Ouvir ao vivo')}
+bPlay.addEventListener('click',()=>{
+  if(bPlay.classList.contains('tocando'))return parar();
+  aud.src=STREAM+'?t='+Date.now();bPlay.classList.add('tocando');bPlay.setAttribute('aria-label','Parar');
+  aud.play().then(()=>{soma('ouvir',1);conta('novo/play')}).catch(()=>{parar();document.getElementById('bSub').textContent='Não tocou. Toque de novo.'});
+});
+aud.addEventListener('pause',()=>{if(aud.getAttribute('src'))parar()});
+
+window.addEventListener('hashchange',()=>{desenha();window.scrollTo(0,0)});
+desenha();
+atualizaNoAr();
+setInterval(()=>{if(!document.hidden)atualizaNoAr()},30000);
+</script>
+</body>
+</html>
