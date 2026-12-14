@@ -1,23 +1,23 @@
 {
   "fonte": "GoatCounter (analytics real, privacy-first)",
-  "atualizado_em": "2026-12-13",
-  "visitas_30d": 432,
-  "paises_total": 15,
+  "atualizado_em": "2026-12-14",
+  "visitas_30d": 455,
+  "paises_total": 14,
   "top_paises": [
     {
       "id": "BR",
       "pais": "Brazil",
-      "count": 210
+      "count": 220
     },
     {
       "id": "US",
       "pais": "United States",
-      "count": 206
+      "count": 207
     },
     {
       "id": "PY",
       "pais": "Paraguay",
-      "count": 6
+      "count": 16
     },
     {
       "id": "AU",
@@ -30,11 +30,6 @@
       "count": 3
     },
     {
-      "id": "PT",
-      "pais": "Portugal",
-      "count": 3
-    },
-    {
       "id": "IE",
       "pais": "Ireland",
       "count": 2
@@ -43,12 +38,17 @@
       "id": "MX",
       "pais": "Mexico",
       "count": 2
+    },
+    {
+      "id": "CA",
+      "pais": "Canada",
+      "count": 1
     }
   ],
   "top_paginas": [
     {
       "path": "/",
-      "count": 195
+      "count": 204
     },
     {
       "path": "r/spotify/artista",
@@ -59,11 +59,11 @@
       "count": 16
     },
     {
-      "path": "r/apple/playlist-pt",
-      "count": 8
+      "path": "/capela",
+      "count": 11
     },
     {
-      "path": "/capela",
+      "path": "r/apple/playlist-pt",
       "count": 8
     }
   ]
