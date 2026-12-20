@@ -32,7 +32,17 @@
   <podcast:value type="lightning" method="lnaddress" suggested="0.00000005000">
     <podcast:valueRecipient name="Rádio Bitcoin.org" type="lnaddress" address="texugorecords@walletofsatoshi.com" split="100"/>
   </podcast:value>
-  <lastBuildDate>Sun, 20 Dec 2026 13:05:05 -0300</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 17:05:02 -0300</lastBuildDate>
+  <item>
+    <title>Missão Bitcoin — 20/12/2026 17:05</title>
+    <description>A missão em campo: Bitcoin no mundo real.</description>
+    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-20_1705_missao_bitcoin_cde.mp3" length="317274" type="audio/mpeg"/>
+    <guid isPermaLink="false">7d0d62c631613da487280b4c22c29ae9</guid>
+    <pubDate>Sun, 20 Dec 2026 17:05:02 -0300</pubDate>
+    <itunes:duration>00:00:19</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Siga o Dinheiro — 20/12/2026 13:05</title>
     <description>O fluxo do dinheiro do dia, explicado.</description>
@@ -3021,16 +3031,6 @@
     <guid isPermaLink="false">f677daf0f654b1141bb4766a331e3d68</guid>
     <pubDate>Sun, 29 Nov 2026 13:05:04 -0300</pubDate>
     <itunes:duration>00:00:22</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Boletim de Notícias Bitcoin — 29/11/2026 10:05</title>
-    <description>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</description>
-    <itunes:summary>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-29_1005_boletim_noticias.mp3" length="1381816" type="audio/mpeg"/>
-    <guid isPermaLink="false">bf42adcf18b50def4989af7f121e3633</guid>
-    <pubDate>Sun, 29 Nov 2026 10:05:05 -0300</pubDate>
-    <itunes:duration>00:01:26</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
