@@ -32,7 +32,37 @@
   <podcast:value type="lightning" method="lnaddress" suggested="0.00000005000">
     <podcast:valueRecipient name="Rádio Bitcoin.org" type="lnaddress" address="texugorecords@walletofsatoshi.com" split="100"/>
   </podcast:value>
-  <lastBuildDate>Mon, 21 Dec 2026 10:05:05 -0300</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 13:05:05 -0300</lastBuildDate>
+  <item>
+    <title>Siga o Dinheiro — 21/12/2026 13:05</title>
+    <description>O fluxo do dinheiro do dia, explicado.</description>
+    <itunes:summary>O fluxo do dinheiro do dia, explicado.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-21_1305_fluxo_dinheiro.mp3" length="368265" type="audio/mpeg"/>
+    <guid isPermaLink="false">481c3a550deb836ba533b66eca669217</guid>
+    <pubDate>Mon, 21 Dec 2026 13:05:05 -0300</pubDate>
+    <itunes:duration>00:00:23</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Plantão Bitcoin — 21/12/2026 13:05</title>
+    <description>Alerta de preço: o que aconteceu e por quê.</description>
+    <itunes:summary>Alerta de preço: o que aconteceu e por quê.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-21_1305_alerta_preco.mp3" length="598978" type="audio/mpeg"/>
+    <guid isPermaLink="false">2204e5c189fd6c6a342a084aa1809cad</guid>
+    <pubDate>Mon, 21 Dec 2026 13:05:05 -0300</pubDate>
+    <itunes:duration>00:00:37</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Missão Bitcoin — 21/12/2026 13:05</title>
+    <description>A missão em campo: Bitcoin no mundo real.</description>
+    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-21_1305_missao_bitcoin_cde.mp3" length="336082" type="audio/mpeg"/>
+    <guid isPermaLink="false">0082cc2ee928b0e1bde6bee95bfabf3b</guid>
+    <pubDate>Mon, 21 Dec 2026 13:05:05 -0300</pubDate>
+    <itunes:duration>00:00:21</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Radar de Mercado — 21/12/2026 10:05</title>
     <description>Leitura do mercado cripto: para onde o dinheiro está indo.</description>
@@ -3001,36 +3031,6 @@
     <guid isPermaLink="false">89c753d18be2e460f8366615c0556a73</guid>
     <pubDate>Mon, 30 Nov 2026 10:05:05 -0300</pubDate>
     <itunes:duration>00:01:15</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Boletim de Notícias Bitcoin — 29/11/2026 22:05</title>
-    <description>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</description>
-    <itunes:summary>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-29_2205_boletim_noticias.mp3" length="1452033" type="audio/mpeg"/>
-    <guid isPermaLink="false">3b0f7a6d63a25631d777ace8431f2164</guid>
-    <pubDate>Sun, 29 Nov 2026 22:05:00 -0300</pubDate>
-    <itunes:duration>00:01:30</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Plantão das IAs — 29/11/2026 22:05</title>
-    <description>O que a inteligência artificial aprontou hoje.</description>
-    <itunes:summary>O que a inteligência artificial aprontou hoje.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-29_2205_plantao_ia.mp3" length="1033238" type="audio/mpeg"/>
-    <guid isPermaLink="false">8c32c82cc25e87edce8981d919f661b4</guid>
-    <pubDate>Sun, 29 Nov 2026 22:05:00 -0300</pubDate>
-    <itunes:duration>00:01:04</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Plantão Bitcoin — 29/11/2026 22:05</title>
-    <description>Alerta de preço: o que aconteceu e por quê.</description>
-    <itunes:summary>Alerta de preço: o que aconteceu e por quê.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-11-29_2205_alerta_preco.mp3" length="544643" type="audio/mpeg"/>
-    <guid isPermaLink="false">5ef951277ac634a6df017d0f4b356a44</guid>
-    <pubDate>Sun, 29 Nov 2026 22:05:00 -0300</pubDate>
-    <itunes:duration>00:00:34</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
