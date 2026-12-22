@@ -32,7 +32,17 @@
   <podcast:value type="lightning" method="lnaddress" suggested="0.00000005000">
     <podcast:valueRecipient name="Rádio Bitcoin.org" type="lnaddress" address="texugorecords@walletofsatoshi.com" split="100"/>
   </podcast:value>
-  <lastBuildDate>Tue, 22 Dec 2026 10:05:05 -0300</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 13:05:05 -0300</lastBuildDate>
+  <item>
+    <title>Missão Bitcoin — 22/12/2026 13:05</title>
+    <description>A missão em campo: Bitcoin no mundo real.</description>
+    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-22_1305_missao_bitcoin_cde.mp3" length="342769" type="audio/mpeg"/>
+    <guid isPermaLink="false">f30e65f1a99967123a68d4c4a705ca2d</guid>
+    <pubDate>Tue, 22 Dec 2026 13:05:05 -0300</pubDate>
+    <itunes:duration>00:00:21</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Boletim de Notícias Bitcoin — 22/12/2026 10:05</title>
     <description>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</description>
@@ -3021,16 +3031,6 @@
     <guid isPermaLink="false">22c0c9f333b36705992c2b6915039624</guid>
     <pubDate>Tue, 01 Dec 2026 17:05:06 -0300</pubDate>
     <itunes:duration>00:00:18</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Siga o Dinheiro — 01/12/2026 13:05</title>
-    <description>O fluxo do dinheiro do dia, explicado.</description>
-    <itunes:summary>O fluxo do dinheiro do dia, explicado.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-12-01_1305_fluxo_dinheiro.mp3" length="1282759" type="audio/mpeg"/>
-    <guid isPermaLink="false">0aae6a6425e243a9ac095711dde76c84</guid>
-    <pubDate>Tue, 01 Dec 2026 13:05:04 -0300</pubDate>
-    <itunes:duration>00:01:20</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
