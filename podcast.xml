@@ -32,7 +32,27 @@
   <podcast:value type="lightning" method="lnaddress" suggested="0.00000005000">
     <podcast:valueRecipient name="Rádio Bitcoin.org" type="lnaddress" address="texugorecords@walletofsatoshi.com" split="100"/>
   </podcast:value>
-  <lastBuildDate>Wed, 23 Dec 2026 10:05:05 -0300</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:05:05 -0300</lastBuildDate>
+  <item>
+    <title>Siga o Dinheiro — 23/12/2026 13:05</title>
+    <description>O fluxo do dinheiro do dia, explicado.</description>
+    <itunes:summary>O fluxo do dinheiro do dia, explicado.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-23_1305_fluxo_dinheiro.mp3" length="1465407" type="audio/mpeg"/>
+    <guid isPermaLink="false">c92b6d48204bd5d0b4b25cc2b5325040</guid>
+    <pubDate>Wed, 23 Dec 2026 13:05:05 -0300</pubDate>
+    <itunes:duration>00:01:31</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Missão Bitcoin — 23/12/2026 13:05</title>
+    <description>A missão em campo: Bitcoin no mundo real.</description>
+    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2026-12-23_1305_missao_bitcoin_cde.mp3" length="336082" type="audio/mpeg"/>
+    <guid isPermaLink="false">354c4c736aabb5cbb99760bafbea859e</guid>
+    <pubDate>Wed, 23 Dec 2026 13:05:05 -0300</pubDate>
+    <itunes:duration>00:00:21</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Boletim de Notícias Bitcoin — 23/12/2026 10:05</title>
     <description>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</description>
@@ -3011,26 +3031,6 @@
     <guid isPermaLink="false">7c4baff487f3df081b4f2eafd96c6728</guid>
     <pubDate>Wed, 02 Dec 2026 17:05:06 -0300</pubDate>
     <itunes:duration>00:01:11</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Missão Bitcoin — 02/12/2026 17:05</title>
-    <description>A missão em campo: Bitcoin no mundo real.</description>
-    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-12-02_1705_missao_bitcoin_cde.mp3" length="259177" type="audio/mpeg"/>
-    <guid isPermaLink="false">88dfa0975f3ef0057009476a66db427a</guid>
-    <pubDate>Wed, 02 Dec 2026 17:05:06 -0300</pubDate>
-    <itunes:duration>00:00:16</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Missão Bitcoin — 02/12/2026 13:05</title>
-    <description>A missão em campo: Bitcoin no mundo real.</description>
-    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-12-02_1305_missao_bitcoin_cde.mp3" length="336500" type="audio/mpeg"/>
-    <guid isPermaLink="false">2baf6f8a6315526a4b3b1748562ffa00</guid>
-    <pubDate>Wed, 02 Dec 2026 13:05:05 -0300</pubDate>
-    <itunes:duration>00:00:21</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
