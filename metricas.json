@@ -1,6 +1,6 @@
 {
   "fonte": "GoatCounter (analytics real, privacy-first)",
-  "atualizado_em": "2026-12-28",
+  "atualizado_em": "2026-12-29",
   "visitas_30d": 448,
   "paises_total": 18,
   "top_paises": [
@@ -12,7 +12,7 @@
     {
       "id": "US",
       "pais": "United States",
-      "count": 195
+      "count": 192
     },
     {
       "id": "PY",
@@ -30,6 +30,11 @@
       "count": 3
     },
     {
+      "id": "GB",
+      "pais": "United Kingdom",
+      "count": 3
+    },
+    {
       "id": "IE",
       "pais": "Ireland",
       "count": 3
@@ -38,17 +43,12 @@
       "id": "SE",
       "pais": "Sweden",
       "count": 3
-    },
-    {
-      "id": "GB",
-      "pais": "United Kingdom",
-      "count": 2
     }
   ],
   "top_paginas": [
     {
       "path": "/",
-      "count": 219
+      "count": 216
     },
     {
       "path": "r/spotify/artista",
@@ -60,7 +60,7 @@
     },
     {
       "path": "r/apple/artista",
-      "count": 10
+      "count": 12
     },
     {
       "path": "r/apple/musica-6797743770",
