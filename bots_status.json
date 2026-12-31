@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-31 18:23:28",
-  "atualizado_ts": 1798752208,
+  "atualizado_em": "2026-12-31 18:33:47",
+  "atualizado_ts": 1798752827,
   "polymarket_bots": {
     "petlendas_bsb": {
       "nome": "PETLENDAS BSB",
@@ -67,8 +67,8 @@
     }
   },
   "radio_panel": {
-    "hora": "18:23:28",
-    "ts": 1798752208,
+    "hora": "18:33:47",
+    "ts": 1798752827,
     "pnl_total": 2.19,
     "bots": [
       {
@@ -112,10 +112,10 @@
         "nome": "MAC MINI",
         "papel": "M2 - bots + locutores",
         "online": true,
-        "cpu": 33.5,
-        "ram_pct": 90.7,
+        "cpu": 22.5,
+        "ram_pct": 92.3,
         "disk_pct": 4.0,
-        "uptime": "10 mins"
+        "uptime": "20 mins"
       },
       {
         "nome": "INTEL",
