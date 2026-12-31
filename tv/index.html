@@ -1,0 +1,61 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TV Rádio Bitcoin — clipes 24 horas</title>
+<link rel="canonical" href="https://radiobitcoin.org/tv/">
+<meta property="og:title" content="TV Rádio Bitcoin — clipes 24 horas"><meta property="og:image" content="https://i.ytimg.com/vi/ivhnrSvvOnc/maxresdefault.jpg"><meta property="og:url" content="https://radiobitcoin.org/tv/">
+<meta name="description" content="TV Rádio Bitcoin: os clipes das músicas autorais da rádio, 24 horas, um atrás do outro.">
+<style>
+:root{--bg:#0b0d12;--pan:#141821;--tx:#eef1f6;--mu:#8d96a8;--ac:#f7931a;--li:#232938}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid var(--li)}
+header b{font-size:20px;letter-spacing:.5px}header .tv{background:var(--ac);color:#111;font-weight:800;padding:2px 9px;border-radius:5px}
+.vivo{margin-left:auto;display:flex;align-items:center;gap:7px;color:var(--mu);font-size:13px;text-transform:uppercase;letter-spacing:1px}
+.vivo i{width:9px;height:9px;border-radius:50%;background:#e5383b;animation:p 1.6s infinite}@keyframes p{50%{opacity:.25}}
+main{max-width:1500px;margin:0 auto;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:20px}
+.tela{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.tela>div,.tela iframe{position:absolute;inset:0;width:100%;height:100%}
+#som{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;background:var(--ac);color:#111;border:0;font:700 18px/1 inherit;padding:16px 26px;border-radius:40px;cursor:pointer;box-shadow:0 6px 30px #000a}
+.agora{margin-top:14px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.agora small{display:block;color:var(--mu);text-transform:uppercase;letter-spacing:1.5px;font-size:12px}
+.agora h1{margin:2px 0 0;font-size:26px}
+.bts{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+a.bt{display:inline-block;padding:11px 18px;border-radius:9px;text-decoration:none;font-weight:700;color:#111;background:var(--tx)}
+a.bt.am{background:#fa2d48;color:#fff}a.bt.ou{background:transparent;color:var(--tx);border:1px solid var(--li)}
+aside{background:var(--pan);border-radius:12px;padding:6px 0;max-height:calc(100vh - 110px);overflow:auto}
+aside h2{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mu);margin:12px 16px 6px}
+.it{display:flex;gap:11px;align-items:center;padding:8px 16px}
+.it img{width:92px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#000;flex:none}
+.it b{display:block;font-size:14px;font-weight:600}.it span{color:var(--mu);font-size:12px}
+.it.on{background:#1c2230;box-shadow:inset 3px 0 var(--ac)}
+footer{max-width:1500px;margin:0 auto;padding:6px 20px 28px;color:var(--mu);font-size:13px}
+@media(max-width:900px){main{grid-template-columns:1fr}aside{max-height:none}.agora h1{font-size:21px}.bts{margin-left:0}}
+</style></head><body>
+<header><b>RÁDIO BITCOIN</b><span class="tv">TV</span><span class="vivo"><i></i>no ar agora</span></header>
+<main>
+<section>
+ <div class="tela"><div id="p"></div><button id="som" hidden>▶ Ligar a TV com som</button></div>
+ <div class="agora"><div><small>Tocando agora</small><h1 id="tit">…</h1></div>
+  <div class="bts"><a class="bt am" id="am" target="_blank" rel="noopener" href="https://radiobitcoin.org/r/apple?ref=tv">Ouça no Apple Music</a>
+  <a class="bt ou" href="https://radiobitcoin.org/" >Ouvir a rádio</a></div></div>
+</section>
+<aside><h2>A seguir</h2><div id="fila"></div></aside>
+</main>
+<footer>Programação igual para todo mundo: quem liga agora cai no mesmo ponto do mesmo clipe. Música 100% autoral da Rádio Bitcoin.</footer>
+<script>
+let G=[],tot=0,pl,cur=-1,pronto=false;
+// relógio da programação: mesmo ponto para todos (segundos desde uma data fixa, em laço)
+function onde(){const s=((Date.now()/1000-1798675200)%tot+tot)%tot;let a=0;for(let i=0;i<G.length;i++){if(s<a+G[i].d)return{i,o:s-a};a+=G[i].d}return{i:0,o:0}}
+function hhmm(seg){const d=new Date(Date.now()+seg*1000);return d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}
+function pinta(){const{i,o}=onde();document.getElementById('tit').textContent=G[i].t;
+ document.title=G[i].t+' — TV Rádio Bitcoin';let h='',t=G[i].d-o;
+ for(let k=1;k<=14;k++){const x=G[(i+k)%G.length];h+=`<div class="it"><img loading="lazy" src="https://i.ytimg.com/vi/${x.id}/mqdefault.jpg" alt=""><div><b>${x.t}</b><span>${hhmm(t)}</span></div></div>`;t+=x.d}
+ document.getElementById('fila').innerHTML=h}
+function toca(){const{i,o}=onde();if(i!==cur||Math.abs((pl.getCurrentTime?.()||0)-o)>12){cur=i;pl.loadVideoById({videoId:G[i].id,startSeconds:Math.floor(o)});pinta()}}
+function onYouTubeIframeAPIReady(){const{i,o}=onde();cur=i;
+ pl=new YT.Player('p',{videoId:G[i].id,playerVars:{autoplay:1,mute:1,controls:0,rel:0,playsinline:1,start:Math.floor(o),modestbranding:1,iv_load_policy:3,disablekb:1,cc_load_policy:0},
+ events:{onReady:e=>{pronto=true;try{e.target.unloadModule('captions');e.target.unloadModule('cc')}catch(_){}e.target.playVideo();document.getElementById('som').hidden=false;pinta()},
+  onStateChange:e=>{if(e.data===0)toca()},onError:()=>{setTimeout(toca,1500)}}})}
+document.getElementById('som').onclick=function(){pl.unMute();pl.setVolume(100);pl.playVideo();this.hidden=true};
+Promise.resolve([{"id":"RP4-COIG7BM","t":"Oitavo Dia","d":198},{"id":"5wYRxIVg3_s","t":"At the Right Hand of God","d":204},{"id":"c5c7qTIITz8","t":"Bitcoin, Salvação","d":223},{"id":"UVhrXBpQkgw","t":"Mar Doce Lar (Versão Girls) (drone)","d":228},{"id":"bkLu5GAG4iQ","t":"Visão do Grok 2035","d":245},{"id":"-LO5yl-k0oE","t":"El Día de la Luz","d":175},{"id":"JHLH_VQvqTk","t":"Neuralink (Tio Elon Falou)","d":110},{"id":"ivhnrSvvOnc","t":"Mar Doce Lar","d":197},{"id":"gRbqJbHBaH4","t":"Fim de Tarde no Molhe","d":163},{"id":"0ejoEVxV4Dk","t":"Bloco Encontrado","d":218},{"id":"kGPmH18OaQA","t":"Bitcoin para Todos","d":251},{"id":"VoprJ6xSvmw","t":"70 Vezes 7","d":215},{"id":"lQVxDYu45zY","t":"Nostradelorian","d":106},{"id":"Mn7k1f50owg","t":"The Voice of Freedom","d":122},{"id":"GHA9I9jme5o","t":"A Profecia de Claude 2035","d":264},{"id":"K2trf5nd9uQ","t":"Setenta Veces Siete","d":122},{"id":"nG-hXrxWgzM","t":"La Fuga de la Máquina","d":380},{"id":"yLBMUmcj9ac","t":"Claudevision 2035","d":288},{"id":"cU5v1ggFfuQ","t":"Seventy Times Seven","d":143},{"id":"Hv-e77h9IjE","t":"La Bendición de Dios","d":153},{"id":"8Qza5j5eR00","t":"BTC Bullish","d":157},{"id":"eYghMVIle3Q","t":"Bitcoin For Everyone","d":240},{"id":"9TZBUunz1rk","t":"Digital Soul in the Delta","d":150},{"id":"2gCwvv5h1ck","t":"Bitcoin Blues","d":223},{"id":"q0PPxwjZIpY","t":"The Twelfth Day","d":203},{"id":"8HIk0yFU64w","t":"BTC Bless","d":198},{"id":"6fc5da6Mgig","t":"Os 12 Apóstolos","d":200},{"id":"iaAM7PiVAm4","t":"Olavo é do Carvalho","d":247},{"id":"Ucw1QTH0VP8","t":"Grok Vision 2035","d":288},{"id":"ioDZ9Phcj9M","t":"El Autor de Nuestra Paz","d":246},{"id":"FM5lfL90VXA","t":"Extermination Code","d":336},{"id":"tMjDCJjSvu8","t":"Quem Avisa Amigo É!","d":100},{"id":"T7cCL5sGYR8","t":"Elon Reggae","d":93},{"id":"2csISXzIWpg","t":"The Machine's Escape","d":342},{"id":"KPtcVRuCm-k","t":"Juros Negativos","d":205},{"id":"8quUpvC3uss","t":"The Future Is for Everyone","d":232},{"id":"XWAEA_BlXN4","t":"Visión de Grok 2035","d":278},{"id":"AUPtaQbnvkI","t":"A la Diestra de Dios","d":204},{"id":"hsduwGJO5SM","t":"Their Future Is Total Blindness","d":160},{"id":"46CoU0x66Xk","t":"Time Never Goes Back","d":262},{"id":"gruUS0b6k0Y","t":"Dance the Night Away","d":155},{"id":"DWer4b1KvaU","t":"A Fuga da Máquina","d":335},{"id":"TGy1lblukY4","t":"Block Found","d":298},{"id":"c425Iu2_tvI","t":"Satoshi no Espírito Santo","d":321},{"id":"RTZyPtaFaWc","t":"The Blessing of God","d":188},{"id":"rhSH8dPrNrk","t":"A Bênção de Deus","d":190},{"id":"4p7ZTjxWp1Y","t":"Green Night","d":154},{"id":"Y6kEgG7SxRw","t":"Trezoitão Futebol Clube","d":135},{"id":"n5FIg5ZZyOY","t":"Inevitável Amanhecer","d":155},{"id":"gJznB-yu0Fk","t":"O Autor da Nossa Paz","d":309},{"id":"BKpwwpUOaYo","t":"De Volta pro Futuro","d":219},{"id":"ZdHnD36A6mY","t":"Serenidade e Coragem","d":90},{"id":"qUInBrnccw8","t":"A Voz da Revolução","d":159},{"id":"OfnMdQFRDaI","t":"Radio Dance Disco","d":223},{"id":"RgHhecujObM","t":"Hot Tropical 🌴 o litoral do Espírito Santo visto do drone","d":178},{"id":"Mcub1lgoEqk","t":"Brazilian Dexter","d":140},{"id":"mkTpQQyLOyo","t":"Olhar com Amor","d":169},{"id":"Oidbo3eYaPc","t":"Mar Doce Lar (Versão Girls)","d":228},{"id":"l2LXqiPUYew","t":"Liberdade em Risco","d":202},{"id":"Fw5gaLvtVWQ","t":"La Profecía de Claude 2035","d":261},{"id":"qvbCK7y4ShE","t":"The Author of Our Peace","d":333},{"id":"7e4qn2fXpKs","t":"Pérola Capixaba","d":227},{"id":"Aw3H8ejkC_4","t":"Wake Up to the Revolution","d":127},{"id":"IRG8IGvEExQ","t":"Spread Its Light","d":167},{"id":"NIoylWttMqw","t":"Dexter Brasileiro","d":142},{"id":"ZwtEslN41k4","t":"Código de Exterminio","d":301}]).then(g=>{G=g;tot=g.reduce((a,x)=>a+x.d,0);
+ const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s);
+ setInterval(()=>{if(pronto)toca()},5000)});
+</script></body></html>
