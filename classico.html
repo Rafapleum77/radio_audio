@@ -7426,8 +7426,8 @@ iaRender();
 
 <!-- ===== PLAYER AO VIVO (stream Icecast 24/7) ===== -->
 <style>
-  #liveRadio{position:fixed;left:16px;bottom:16px;z-index:99999;display:flex;align-items:center;gap:11px;background:linear-gradient(160deg,#0d1424,#0a0e1a);border:1px solid rgba(0,212,255,.45);border-radius:999px;padding:8px 16px 8px 9px;box-shadow:0 8px 30px -8px rgba(0,212,255,.55);font-family:'Share Tech Mono',ui-monospace,monospace}
-  #liveRadio .qp-bw{position:relative;width:42px;height:42px;flex:0 0 auto}
+  #liveRadio{position:fixed;left:16px;bottom:28px;z-index:99999;display:flex;align-items:center;gap:11px;background:linear-gradient(160deg,#0d1424,#0a0e1a);border:1px solid rgba(0,212,255,.45);border-radius:999px;padding:6px 16px 6px 7px;box-shadow:0 8px 30px -8px rgba(0,212,255,.55);font-family:'Share Tech Mono',ui-monospace,monospace}
+  #liveRadio .qp-bw{position:relative;width:56px;height:56px;flex:0 0 auto}
   #liveRadio .qp-ring{position:absolute;inset:-3px;border-radius:50%;border:1.5px solid rgba(0,212,255,.5);pointer-events:none}
   #liveRadio.qp-playing .qp-ring{animation:qpMiniBeat 1.5s ease-in-out infinite}
   @keyframes qpMiniBeat{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.14);opacity:.3}}
@@ -7764,7 +7764,7 @@ iaRender();
   if(dismissed()) return;
   var css=document.createElement('style');
   css.textContent=""
-   +"#rb-teaser{position:fixed;left:12px;bottom:12px;z-index:99990;display:flex;align-items:center;gap:8px;padding:9px 12px;border-radius:999px;background:linear-gradient(180deg,rgba(30,22,4,.95),rgba(10,8,2,.97));border:1px solid rgba(242,169,0,.6);box-shadow:0 0 22px rgba(242,169,0,.35);cursor:pointer;font-family:ui-monospace,Menlo,monospace;color:#f6d488;font-size:11px;letter-spacing:.5px;animation:rbpulse 2.6s ease-in-out infinite,rbin .6s ease}"
+   +"#rb-teaser{position:fixed;left:16px;bottom:110px;z-index:99990;display:flex;align-items:center;gap:8px;padding:9px 12px;border-radius:999px;background:linear-gradient(180deg,rgba(30,22,4,.95),rgba(10,8,2,.97));border:1px solid rgba(242,169,0,.6);box-shadow:0 0 22px rgba(242,169,0,.35);cursor:pointer;font-family:ui-monospace,Menlo,monospace;color:#f6d488;font-size:11px;letter-spacing:.5px;animation:rbpulse 2.6s ease-in-out infinite,rbin .6s ease}"
    +"@keyframes rbin{from{transform:translateY(20px);opacity:0}to{transform:none;opacity:1}}"
    +"@keyframes rbpulse{0%,100%{box-shadow:0 0 18px rgba(242,169,0,.3)}50%{box-shadow:0 0 30px rgba(242,169,0,.55)}}"
    +"#rb-teaser .egg{font-size:16px;animation:rbfloat 3s ease-in-out infinite}"
