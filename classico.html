@@ -7445,6 +7445,7 @@ iaRender();
   #liveRadio.qp-playing #liveDot{box-shadow:0 0 9px #ef4444;animation:qpMiniBlink 1s steps(2) infinite}
   @keyframes qpMiniBlink{50%{opacity:.2}}
   #liveRadio .qp-sub{color:#7f92b5;font-size:9px;letter-spacing:1.5px}
+  @media (max-width:768px){#liveRadio{bottom:12px;gap:10px;padding:3px 14px 3px 3px}#liveRadio .qp-ring{inset:-1px}}
 </style>
 <div id="liveRadio">
   <div class="qp-bw"><span class="qp-ring"></span>
@@ -7771,7 +7772,7 @@ iaRender();
    +"@keyframes rbfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}"
    +"#rb-teaser b{color:#f2a900}"
    +"#rb-teaser .x{margin-left:2px;color:#8a7a5a;font-weight:800;padding:0 4px}"
-   +"@media(max-width:520px){#rb-teaser{font-size:10px;padding:8px 10px}}";
+   +"@media(max-width:520px){#rb-teaser{font-size:10px;padding:8px 10px}}@media(max-width:768px){#rb-teaser{bottom:86px}}@media(max-width:480px){#rb-teaser{bottom:162px}}";
   document.head.appendChild(css);
   var t=document.createElement('div'); t.id='rb-teaser';
   t.innerHTML="<span class='egg'>&#129370;</span><span><b>21.000 sats</b> escondidos aqui</span><span class='x' title='fechar'>&times;</span>";
