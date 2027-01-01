@@ -6,6 +6,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://radiobitcoin.org/mapa/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://radiobitcoin.org/recovery.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -115,4 +120,9 @@
   <url><loc>https://radiobitcoin.org/guia/</loc><lastmod>2026-09-15</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://radiobitcoin.org/app/</loc><lastmod>2026-09-15</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://radiobitcoin.org/bolhas/</loc><lastmod>2026-09-16</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url>
+    <loc>https://radiobitcoin.org/classico.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
