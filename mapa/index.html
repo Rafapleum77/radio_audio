@@ -59,6 +59,8 @@ aside{display:flex;flex-direction:column;min-height:0;border-right:1px solid var
 .radio a{color:#111;font-weight:700}
 #mapa{min-height:0}
 .leaflet-container{background:#0d0f12;font:inherit}
+.leaflet-container .leaflet-control-attribution{background:rgba(13,15,18,.82);color:#9aa3af;font-size:10.5px;line-height:1.5;padding:1px 7px}
+.leaflet-container .leaflet-control-attribution a{color:#cfd5dd}
 .leaflet-tile{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.9) saturate(.6)}
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#15181d;color:var(--texto)}
 .leaflet-popup-content{margin:12px 14px;font-size:14px;line-height:1.45}
@@ -151,16 +153,29 @@ aside{display:flex;flex-direction:column;min-height:0;border-right:1px solid var
   var mapa = L.map('mapa',{zoomControl:true}).setView([-15.5,-52],4);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,
     attribution:'&copy; colaboradores do <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · dados <a href="https://btcmap.org">BTC Map</a>'}).addTo(mapa);
+  mapa.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
   var grupo = L.markerClusterGroup({showCoverageOnHover:false,maxClusterRadius:48,chunkedLoading:true,
     iconCreateFunction:function(c){ var n=c.getChildCount(), t=n<10?30:n<100?38:46;
       return L.divIcon({html:'<div class="grupo" style="width:'+t+'px;height:'+t+'px;font-size:'+(n<100?13:12)+'px">'+n+'</div>',className:'',iconSize:[t,t]}); }});
   mapa.addLayer(grupo);
   var pino = L.divIcon({html:'<div class="pino">₿</div>',className:'',iconSize:[26,26],iconAnchor:[13,13],popupAnchor:[0,-12]});
 
+  function horario(h){
+    var D = {Mo:'seg',Tu:'ter',We:'qua',Th:'qui',Fr:'sex',Sa:'sáb',Su:'dom',PH:'feriados',SH:'férias escolares'};
+    var M = {Jan:'jan',Feb:'fev',Mar:'mar',Apr:'abr',May:'mai',Jun:'jun',Jul:'jul',Aug:'ago',Sep:'set',Oct:'out',Nov:'nov',Dec:'dez'};
+    return String(h).split(/\s*;\s*/).filter(function(r){ return r; }).map(function(r){
+      return r.replace(/"?by appointment(?: only)?"?/ig,'com hora marcada').replace(/\b24\/7\b/g,'aberto 24 horas')
+        .replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH|SH)\b/g,function(d){ return D[d]; })
+        .replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g,function(m){ return M[m]; })
+        .replace(/(seg|ter|qua|qui|sex|sáb|dom)\s*-\s*(seg|ter|qua|qui|sex|sáb|dom)/g,'$1 a $2')
+        .replace(/(\d{1,2}:\d{2})\s*-\s*(\d{1,2}:\d{2})/g,'$1 às $2').replace(/(\d{2})\s*,\s*(\d{1,2}:\d{2})/g,'$1 e $2').replace(/\s*,\s*/g,', ')
+        .replace(/\b(off|closed)\b/ig,'fechado').replace(/\bopen\b/ig,'aberto').replace(/\s*\|\|\s*/g,' ou ');
+    });
+  }
   function balao(p){
     var h = '<b>'+esc(p.name||'Sem nome')+'</b><br><span style="color:#9aa3af">'+esc(NOME_GRUPO[p.g])+'</span>';
     if(p.address) h += '<br>'+esc(p.address);
-    if(p.opening_hours) h += '<br><span style="color:#9aa3af">Horário: '+esc(p.opening_hours)+'</span>';
+    if(p.opening_hours) h += '<br><span style="color:#9aa3af">Horário: '+horario(p.opening_hours).map(function(r){ return esc(r); }).join('<br>')+'</span>';
     if(p.phone) h += '<br>'+esc(p.phone);
     var l = ['<a target="_blank" rel="noopener" data-ev="mapa/rota" href="https://www.google.com/maps/dir/?api=1&destination='+p.lat+','+p.lon+'">Como chegar</a>'];
     if(p.website && /^https?:\/\//i.test(p.website)) l.push('<a target="_blank" rel="noopener nofollow" href="'+esc(p.website)+'">Site</a>');
@@ -169,7 +184,7 @@ aside{display:flex;flex-direction:column;min-height:0;border-right:1px solid var
     if(p.verified_at) h += '<br><span style="color:#9aa3af;font-size:12px">Conferido em '+esc(dataBR(p.verified_at))+'</span>';
     return h;
   }
-  P.forEach(function(p){ p.m = L.marker([p.lat,p.lon],{icon:pino,title:p.name||''}); p.m.bindPopup(function(){ return balao(p); }); });
+  P.forEach(function(p){ p.m = L.marker([p.lat,p.lon],{icon:pino,title:p.name||''}); p.m.bindPopup(function(){ return balao(p); }, {maxWidth:260, autoPanPaddingTopLeft:[52,10], autoPanPaddingBottomRight:[8,10]}); });
   mapa.on('popupopen',function(){ conta('mapa/ponto'); });
   document.addEventListener('click',function(ev){ var a = ev.target.closest && ev.target.closest('[data-ev]'); if(a) conta(a.getAttribute('data-ev')); });
 
