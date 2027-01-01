@@ -7412,8 +7412,9 @@ iaRender();
     }
     .rb-sticky-cta:active { transform: scale(0.98); }
     .rb-sticky-cta__price { background:#000; color:#f2a900; padding:3px 8px; border-radius:4px; font-size:12px; }
-    body { padding-bottom: 56px; }
+    body { padding-bottom: calc(var(--rb-cta-h,46px) + 162px); }  /* o fim da página passa acima do tocador e do selo da Capela */
   }
+  @media (max-width: 480px) { body { padding-bottom: calc(var(--rb-cta-h,46px) + 214px); } }  /* e acima do aviso da caçada */
   @keyframes rb-pulse {
     0%,100% { box-shadow:0 -4px 14px rgba(242,169,0,0.45), inset 0 1px 0 rgba(255,255,255,0.25); }
     50%     { box-shadow:0 -6px 22px rgba(242,169,0,0.75), inset 0 1px 0 rgba(255,255,255,0.3); }
