@@ -32,7 +32,37 @@
   <podcast:value type="lightning" method="lnaddress" suggested="0.00000005000">
     <podcast:valueRecipient name="Rádio Bitcoin.org" type="lnaddress" address="texugorecords@walletofsatoshi.com" split="100"/>
   </podcast:value>
-  <lastBuildDate>Thu, 31 Dec 2026 22:05:05 -0300</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 10:05:05 -0300</lastBuildDate>
+  <item>
+    <title>Boletim de Notícias Bitcoin — 01/01/2027 10:05</title>
+    <description>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</description>
+    <itunes:summary>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2027-01-01_1005_boletim_noticias.mp3" length="1280252" type="audio/mpeg"/>
+    <guid isPermaLink="false">fc712fab9f91adf6bc46487a37364a53</guid>
+    <pubDate>Fri, 01 Jan 2027 10:05:05 -0300</pubDate>
+    <itunes:duration>00:01:20</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Missão Bitcoin — 01/01/2027 10:05</title>
+    <description>A missão em campo: Bitcoin no mundo real.</description>
+    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2027-01-01_1005_missao_bitcoin_cde.mp3" length="305571" type="audio/mpeg"/>
+    <guid isPermaLink="false">1f033cd93de046aca2dfe8daa2211749</guid>
+    <pubDate>Fri, 01 Jan 2027 10:05:05 -0300</pubDate>
+    <itunes:duration>00:00:19</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Clima &amp; Sobrevivência — 01/01/2027 10:05</title>
+    <description>Alerta de clima e preparo, sem alarmismo.</description>
+    <itunes:summary>Alerta de clima e preparo, sem alarmismo.</itunes:summary>
+    <enclosure url="https://podcast.radiobitcoin.org/2027-01-01_1005_alerta_sobrevivencia.mp3" length="1629665" type="audio/mpeg"/>
+    <guid isPermaLink="false">e2788f35391557e5c2244b49fb458b6b</guid>
+    <pubDate>Fri, 01 Jan 2027 10:05:05 -0300</pubDate>
+    <itunes:duration>00:01:41</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Boletim de Notícias Bitcoin — 31/12/2026 22:05</title>
     <description>O que moveu o Bitcoin nas últimas horas, em poucos minutos.</description>
@@ -3001,36 +3031,6 @@
     <guid isPermaLink="false">db7da64dd435aaae560dad979912a5d0</guid>
     <pubDate>Thu, 10 Dec 2026 18:05:00 -0300</pubDate>
     <itunes:duration>00:00:21</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Melhores Oportunidades — 10/12/2026 17:05</title>
-    <description>Onde estão as oportunidades do dia.</description>
-    <itunes:summary>Onde estão as oportunidades do dia.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-12-10_1705_mercado_oportunidades.mp3" length="1256010" type="audio/mpeg"/>
-    <guid isPermaLink="false">85df8f2c887d7b282ea32d8d90a67341</guid>
-    <pubDate>Thu, 10 Dec 2026 17:05:05 -0300</pubDate>
-    <itunes:duration>00:01:18</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Missão Bitcoin — 10/12/2026 17:05</title>
-    <description>A missão em campo: Bitcoin no mundo real.</description>
-    <itunes:summary>A missão em campo: Bitcoin no mundo real.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-12-10_1705_missao_bitcoin_cde.mp3" length="259177" type="audio/mpeg"/>
-    <guid isPermaLink="false">2971615ddf3743b801e35aad9a3b6176</guid>
-    <pubDate>Thu, 10 Dec 2026 17:05:05 -0300</pubDate>
-    <itunes:duration>00:00:16</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-    <title>Siga o Dinheiro — 10/12/2026 13:05</title>
-    <description>O fluxo do dinheiro do dia, explicado.</description>
-    <itunes:summary>O fluxo do dinheiro do dia, explicado.</itunes:summary>
-    <enclosure url="https://podcast.radiobitcoin.org/2026-12-10_1305_fluxo_dinheiro.mp3" length="1085065" type="audio/mpeg"/>
-    <guid isPermaLink="false">120aa5e36053e29729c943ba73d162ad</guid>
-    <pubDate>Thu, 10 Dec 2026 13:05:05 -0300</pubDate>
-    <itunes:duration>00:01:07</itunes:duration>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
